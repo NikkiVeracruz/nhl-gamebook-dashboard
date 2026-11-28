@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-28T08:38:18.618755+00:00",
+  "updated_at": "2026-11-28T21:16:18.853636+00:00",
   "games": [
     {
       "id": "2026020408",
@@ -131,7 +131,9 @@
       "id": "2026020415",
       "date": "2026-11-28",
       "label": "Canadiens @ Golden Knights",
-      "status": "FUT"
+      "status": "LIVE",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020415.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020415.HTM"
     },
     {
       "id": "2026020422",
