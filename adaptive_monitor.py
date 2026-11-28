@@ -10,7 +10,6 @@ import os
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from competition_policy import nhl_game
 
 ET = ZoneInfo("America/New_York")
 SETTINGS = {
@@ -59,7 +58,7 @@ def reports_missing(game, league):
     if league in ("NBA", "WNBA"):
         return not game.get("pdf_url")
     if league == "NHL":
-        return nhl_game(game.get("id")) and not (game.get("gs_url") and game.get("es_url"))
+        return not (game.get("gs_url") and game.get("es_url"))
     return not ((game.get("box_url") or game.get("boxscore_url")) and
                 (game.get("plays_url") or game.get("play_url") or
                  game.get("playbyplay_url")))
@@ -81,6 +80,10 @@ def outstanding(league, today, max_age=URGENT_DAYS):
             continue
         if reports_missing(game, league):
             result.append(game)
+    from pending_reports import outstanding_pending
+    seen = {str(g.get("id")) for g in result}
+    result.extend(g for g in outstanding_pending(setting(league)["archive"],today,max_age)
+                  if str(g.get("id")) not in seen)
     return result
 
 
@@ -122,7 +125,7 @@ def fetch_days(league, today, session=None, horizon=LOOKAHEAD):
             games = response.json().get("games")
             if not isinstance(games, list):
                 raise ValueError(f"Malformed NHL schedule: {day}")
-            if any(nhl_game(g.get("id")) for g in games if isinstance(g, dict)):
+            if games:
                 days.add(day)
         else:
             response = session.get(
@@ -146,8 +149,7 @@ def fetch_days(league, today, session=None, horizon=LOOKAHEAD):
             except (KeyError, TypeError, ValueError):
                 continue
             if today - timedelta(days=1) <= d <= end:
-                if league != "NHL" or nhl_game(game.get("id")):
-                    days.add(d)
+                days.add(d)
     return days
 
 
