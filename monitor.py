@@ -68,6 +68,29 @@ def get_games(session, day):
             if isinstance(venue, str):game["venue_name"] = venue
         if status in {"OFF","FINAL"} and all(type(t.get("score")) is int and t["score"] >= 0 for t in (away,home)):
             game.update(away_score=away["score"],home_score=home["score"])
+            # The existing official score response may include individual goals.
+            # Only publish the period totals when all goals reconcile with the final.
+            end_type=(g.get("gameOutcome") or {}).get("lastPeriodType")
+            final_period=(g.get("periodDescriptor") or {}).get("number")
+            goals=g.get("goals")
+            if end_type in ("REG","OT") and type(final_period) is int and 3<=final_period<=15 and isinstance(goals,list) and away.get("abbrev") and home.get("abbrev") and away["abbrev"]!=home["abbrev"]:
+                lines={"away":[0]*final_period,"home":[0]*final_period}
+                valid=True
+                for goal in goals:
+                    if not isinstance(goal,dict):
+                        valid=False
+                        break
+                    period=(goal.get("periodDescriptor") or {}).get("number")
+                    team=goal.get("teamAbbrev")
+                    if isinstance(team,dict):team=team.get("default")
+                    side="away" if team==away["abbrev"] else "home" if team==home["abbrev"] else None
+                    if side is None or type(period) is not int or not 1<=period<=final_period:
+                        valid=False
+                        break
+                    lines[side][period-1]+=1
+                if valid and [sum(lines["away"]),sum(lines["home"])]==[away["score"],home["score"]]:
+                    game["period_scores"]=lines
+
         # Optional official scoreboard context, independent of report eligibility.
         if status in {"OFF", "FINAL"}:
             outcome = (g.get("gameOutcome") or {}).get("lastPeriodType")
