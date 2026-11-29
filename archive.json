@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T01:17:14.205212+00:00",
+  "updated_at": "2026-11-29T02:24:18.924714+00:00",
   "games": [
+    {
+      "id": "2026020416",
+      "date": "2026-11-28",
+      "label": "Lightning @ Panthers",
+      "status": "OFF",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020416.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020416.HTM"
+    },
     {
       "id": "2026020415",
       "date": "2026-11-28",
