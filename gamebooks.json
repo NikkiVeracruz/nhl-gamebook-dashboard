@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-29T04:22:14.694965+00:00",
+  "updated_at": "2026-11-29T05:28:33.382647+00:00",
   "games": [
     {
       "id": "2026020408",
@@ -147,7 +147,7 @@
       "id": "2026020426",
       "date": "2026-11-28",
       "label": "Ducks @ Kings",
-      "status": "LIVE",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020426.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020426.HTM"
     },
@@ -187,7 +187,7 @@
       "id": "2026020424",
       "date": "2026-11-28",
       "label": "Mammoth @ Stars",
-      "status": "FINAL",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020424.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020424.HTM"
     },
@@ -227,7 +227,7 @@
       "id": "2026020425",
       "date": "2026-11-28",
       "label": "Sharks @ Avalanche",
-      "status": "LIVE",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020425.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020425.HTM"
     },
