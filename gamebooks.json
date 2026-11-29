@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-29T02:24:18.870558+00:00",
+  "updated_at": "2026-11-29T03:17:34.803113+00:00",
   "games": [
     {
       "id": "2026020408",
@@ -139,7 +139,7 @@
       "id": "2026020422",
       "date": "2026-11-28",
       "label": "Capitals @ Blues",
-      "status": "LIVE",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020422.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020422.HTM"
     },
@@ -155,7 +155,7 @@
       "id": "2026020419",
       "date": "2026-11-28",
       "label": "Flames @ Rangers",
-      "status": "LIVE",
+      "status": "FINAL",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020419.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020419.HTM"
     },
@@ -163,7 +163,7 @@
       "id": "2026020423",
       "date": "2026-11-28",
       "label": "Islanders @ Flyers",
-      "status": "LIVE",
+      "status": "FINAL",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020423.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020423.HTM"
     },
@@ -171,7 +171,7 @@
       "id": "2026020418",
       "date": "2026-11-28",
       "label": "Jets @ Devils",
-      "status": "CRIT",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020418.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020418.HTM"
     },
@@ -195,7 +195,7 @@
       "id": "2026020420",
       "date": "2026-11-28",
       "label": "Maple Leafs @ Penguins",
-      "status": "LIVE",
+      "status": "FINAL",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020420.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020420.HTM"
     },
@@ -203,13 +203,15 @@
       "id": "2026020427",
       "date": "2026-11-28",
       "label": "Oilers @ Kraken",
-      "status": "FUT"
+      "status": "LIVE",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020427.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020427.HTM"
     },
     {
       "id": "2026020417",
       "date": "2026-11-28",
       "label": "Predators @ Red Wings",
-      "status": "CRIT",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020417.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020417.HTM"
     },
@@ -217,7 +219,7 @@
       "id": "2026020421",
       "date": "2026-11-28",
       "label": "Senators @ Hurricanes",
-      "status": "LIVE",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020421.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020421.HTM"
     },
