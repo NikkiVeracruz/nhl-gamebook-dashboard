@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T06:22:36.270017+00:00",
+  "updated_at": "2026-11-29T19:41:15.254752+00:00",
   "games": [
     {
       "id": "2026020425",
@@ -31,7 +31,9 @@
       "label": "Oilers @ Kraken",
       "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020427.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020427.HTM"
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020427.HTM",
+      "finish_type": "OT",
+      "final_period": 4
     },
     {
       "id": "2026020420",
@@ -39,7 +41,9 @@
       "label": "Maple Leafs @ Penguins",
       "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020420.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020420.HTM"
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020420.HTM",
+      "finish_type": "OT",
+      "final_period": 4
     },
     {
       "id": "2026020424",

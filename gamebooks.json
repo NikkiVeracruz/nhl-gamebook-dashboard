@@ -5,7 +5,7 @@
     "2026-11-29",
     "2026-11-30"
   ],
-  "updated_at": "2026-11-29T18:50:03.379049+00:00",
+  "updated_at": "2026-11-29T19:41:15.191551+00:00",
   "games": [
     {
       "id": "2026020415",
@@ -76,6 +76,8 @@
       "date": "2026-11-28",
       "label": "Maple Leafs @ Penguins",
       "status": "OFF",
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020420.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020420.HTM"
     },
@@ -84,6 +86,8 @@
       "date": "2026-11-28",
       "label": "Oilers @ Kraken",
       "status": "OFF",
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020427.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020427.HTM"
     },
@@ -121,7 +125,9 @@
       "id": "2026020428",
       "date": "2026-11-29",
       "label": "Wild @ Blackhawks",
-      "status": "PRE"
+      "status": "LIVE",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020428.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020428.HTM"
     },
     {
       "id": "2026020434",
