@@ -1,132 +1,12 @@
 {
-  "window_label": "Nov 27, 2026 – Nov 29, 2026 (ET; 3 AM rollover)",
+  "window_label": "Nov 28, 2026 – Nov 30, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
-  "updated_at": "2026-11-29T06:22:36.210138+00:00",
+  "updated_at": "2026-11-29T08:36:31.703125+00:00",
   "games": [
-    {
-      "id": "2026020408",
-      "date": "2026-11-27",
-      "label": "Avalanche @ Wild",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020408.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020408.HTM"
-    },
-    {
-      "id": "2026020405",
-      "date": "2026-11-27",
-      "label": "Canucks @ Flyers",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020405.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020405.HTM"
-    },
-    {
-      "id": "2026020401",
-      "date": "2026-11-27",
-      "label": "Flames @ Devils",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020401.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020401.HTM"
-    },
-    {
-      "id": "2026020410",
-      "date": "2026-11-27",
-      "label": "Golden Knights @ Sharks",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020410.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020410.HTM"
-    },
-    {
-      "id": "2026020412",
-      "date": "2026-11-27",
-      "label": "Jets @ Islanders",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020412.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020412.HTM"
-    },
-    {
-      "id": "2026020409",
-      "date": "2026-11-27",
-      "label": "Kings @ Ducks",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020409.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020409.HTM"
-    },
-    {
-      "id": "2026020414",
-      "date": "2026-11-27",
-      "label": "Kraken @ Oilers",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020414.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020414.HTM"
-    },
-    {
-      "id": "2026020402",
-      "date": "2026-11-27",
-      "label": "Mammoth @ Predators",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020402.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020402.HTM"
-    },
-    {
-      "id": "2026020400",
-      "date": "2026-11-27",
-      "label": "Maple Leafs @ Bruins",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020400.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020400.HTM"
-    },
-    {
-      "id": "2026020406",
-      "date": "2026-11-27",
-      "label": "Panthers @ Capitals",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020406.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020406.HTM"
-    },
-    {
-      "id": "2026020413",
-      "date": "2026-11-27",
-      "label": "Penguins @ Sabres",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020413.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020413.HTM"
-    },
-    {
-      "id": "2026020411",
-      "date": "2026-11-27",
-      "label": "Rangers @ Blackhawks",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020411.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020411.HTM"
-    },
-    {
-      "id": "2026020407",
-      "date": "2026-11-27",
-      "label": "Red Wings @ Blue Jackets",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020407.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020407.HTM"
-    },
-    {
-      "id": "2026020404",
-      "date": "2026-11-27",
-      "label": "Senators @ Lightning",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020404.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020404.HTM"
-    },
-    {
-      "id": "2026020403",
-      "date": "2026-11-27",
-      "label": "Stars @ Blues",
-      "status": "OFF",
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020403.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020403.HTM"
-    },
     {
       "id": "2026020415",
       "date": "2026-11-28",
@@ -241,6 +121,42 @@
       "id": "2026020428",
       "date": "2026-11-29",
       "label": "Wild @ Blackhawks",
+      "status": "FUT"
+    },
+    {
+      "id": "2026020434",
+      "date": "2026-11-30",
+      "label": "Blackhawks @ Jets",
+      "status": "FUT"
+    },
+    {
+      "id": "2026020432",
+      "date": "2026-11-30",
+      "label": "Blue Jackets @ Penguins",
+      "status": "FUT"
+    },
+    {
+      "id": "2026020435",
+      "date": "2026-11-30",
+      "label": "Canadiens @ Mammoth",
+      "status": "FUT"
+    },
+    {
+      "id": "2026020433",
+      "date": "2026-11-30",
+      "label": "Flyers @ Maple Leafs",
+      "status": "FUT"
+    },
+    {
+      "id": "2026020431",
+      "date": "2026-11-30",
+      "label": "Hurricanes @ Rangers",
+      "status": "FUT"
+    },
+    {
+      "id": "2026020430",
+      "date": "2026-11-30",
+      "label": "Senators @ Predators",
       "status": "FUT"
     }
   ]
