@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-11-29T21:24:40.191005+00:00",
+  "updated_at": "2026-11-29T22:15:21.643837+00:00",
   "games": [
+    {
+      "id": "2026020428",
+      "date": "2026-11-29",
+      "label": "Wild @ Blackhawks",
+      "status": "OFF",
+      "start_time": "2026-11-29T19:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0
+        ],
+        "home": [
+          2,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020428.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020428.HTM"
+    },
     {
       "id": "2026020425",
       "date": "2026-11-28",
