@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-29T05:28:33.382647+00:00",
+  "updated_at": "2026-11-29T06:22:36.210138+00:00",
   "games": [
     {
       "id": "2026020408",
@@ -203,7 +203,7 @@
       "id": "2026020427",
       "date": "2026-11-28",
       "label": "Oilers @ Kraken",
-      "status": "LIVE",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020427.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020427.HTM"
     },

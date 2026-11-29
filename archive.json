@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:28:33.437658+00:00",
+  "updated_at": "2026-11-29T06:22:36.270017+00:00",
   "games": [
     {
       "id": "2026020425",
@@ -24,6 +24,14 @@
       "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020417.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020417.HTM"
+    },
+    {
+      "id": "2026020427",
+      "date": "2026-11-28",
+      "label": "Oilers @ Kraken",
+      "status": "OFF",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020427.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020427.HTM"
     },
     {
       "id": "2026020420",
