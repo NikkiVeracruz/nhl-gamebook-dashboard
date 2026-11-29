@@ -60,6 +60,14 @@ def get_games(session, day):
         home_name = home.get("name", {}).get("default") or home.get("abbrev", "Home")
         status = g.get("gameState", "Scheduled")
         game = {"id": gid, "date": day.isoformat(), "label": f"{away_name} @ {home_name}", "status": status}
+        if isinstance(g.get("startTimeUTC"), str):
+            game["start_time"] = g["startTimeUTC"]
+        if g.get("neutralSite") is True:
+            game["neutral_site"] = True
+            venue = (g.get("venue") or {}).get("default")
+            if isinstance(venue, str):game["venue_name"] = venue
+        if status in {"OFF","FINAL"} and all(type(t.get("score")) is int and t["score"] >= 0 for t in (away,home)):
+            game.update(away_score=away["score"],home_score=home["score"])
         # Optional official scoreboard context, independent of report eligibility.
         if status in {"OFF", "FINAL"}:
             outcome = (g.get("gameOutcome") or {}).get("lastPeriodType")
