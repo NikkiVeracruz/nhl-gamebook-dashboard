@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-29T03:17:34.803113+00:00",
+  "updated_at": "2026-11-29T04:22:14.694965+00:00",
   "games": [
     {
       "id": "2026020408",
@@ -155,7 +155,7 @@
       "id": "2026020419",
       "date": "2026-11-28",
       "label": "Flames @ Rangers",
-      "status": "FINAL",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020419.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020419.HTM"
     },
@@ -163,7 +163,7 @@
       "id": "2026020423",
       "date": "2026-11-28",
       "label": "Islanders @ Flyers",
-      "status": "FINAL",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020423.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020423.HTM"
     },
@@ -187,7 +187,7 @@
       "id": "2026020424",
       "date": "2026-11-28",
       "label": "Mammoth @ Stars",
-      "status": "LIVE",
+      "status": "FINAL",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020424.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020424.HTM"
     },
@@ -195,7 +195,7 @@
       "id": "2026020420",
       "date": "2026-11-28",
       "label": "Maple Leafs @ Penguins",
-      "status": "FINAL",
+      "status": "OFF",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020420.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020420.HTM"
     },
