@@ -60,6 +60,20 @@ def get_games(session, day):
         home_name = home.get("name", {}).get("default") or home.get("abbrev", "Home")
         status = g.get("gameState", "Scheduled")
         game = {"id": gid, "date": day.isoformat(), "label": f"{away_name} @ {home_name}", "status": status}
+        # Optional official scoreboard context, independent of report eligibility.
+        if status in {"OFF", "FINAL"}:
+            outcome = (g.get("gameOutcome") or {}).get("lastPeriodType")
+            descriptor = g.get("periodDescriptor") or {}
+            if outcome in {"OT", "SO"}:
+                game["finish_type"] = outcome
+            period = descriptor.get("number")
+            if type(period) is int and 3 < period <= 99:
+                game["final_period"] = period
+        schedule_state = g.get("gameScheduleState")
+        if schedule_state == "PPD":
+            game["exceptional_status"] = "Postponed"
+        elif schedule_state == "CNCL":
+            game["exceptional_status"] = "Cancelled"
         # NHL publishes report pages during or after games; never show an
         # unverified link, and do not assume a game is final.
         if status in {"LIVE", "CRIT", "OFF", "FINAL"}:
