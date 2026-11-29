@@ -100,5 +100,21 @@ class ThreeDayWindowTests(unittest.TestCase):
             self.assertEqual(feed.read_text(), original)
 
 
+class ReferenceMetadataTests(unittest.TestCase):
+    def test_official_score_and_time_metadata_do_not_replace_report_validation(self):
+        from unittest.mock import Mock
+        import monitor
+        session=Mock()
+        game={"id":2026020001,"gameState":"OFF","startTimeUTC":"2026-11-28T20:00:00Z","awayTeam":{"abbrev":"BOS","score":2},"homeTeam":{"abbrev":"COL","score":3}}
+        session.get.return_value.json.return_value={"games":[game]}
+        with patch.object(monitor,"verified_report",return_value=False) as verify:
+            result=monitor.get_games(session,date(2026,11,28))
+        self.assertEqual(len(result),1)
+        self.assertEqual((result[0]["away_score"],result[0]["home_score"]),(2,3))
+        self.assertEqual(result[0]["start_time"],game["startTimeUTC"])
+        self.assertEqual(verify.call_count,2)
+        self.assertNotIn("gs_url",result[0])
+        self.assertNotIn("es_url",result[0])
+
 if __name__ == "__main__":
     unittest.main()
