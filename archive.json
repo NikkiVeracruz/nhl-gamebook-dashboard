@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-11-30T01:58:40.371008+00:00",
+  "updated_at": "2026-11-30T21:18:45.061108+00:00",
   "games": [
+    {
+      "id": "2026020430",
+      "date": "2026-11-30",
+      "label": "Senators @ Predators",
+      "status": "FINAL",
+      "start_time": "2026-11-30T18:00:00Z",
+      "away_score": 3,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          0,
+          2,
+          1
+        ],
+        "home": [
+          1,
+          1,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020430.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020430.HTM"
+    },
     {
       "id": "2026020428",
       "date": "2026-11-29",
