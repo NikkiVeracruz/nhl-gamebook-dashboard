@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:15:21.643837+00:00",
+  "updated_at": "2026-11-30T01:58:40.371008+00:00",
   "games": [
     {
       "id": "2026020428",
@@ -23,6 +23,33 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020428.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020428.HTM"
+    },
+    {
+      "id": "2026020429",
+      "date": "2026-11-29",
+      "label": "Canucks @ Bruins",
+      "status": "OFF",
+      "start_time": "2026-11-29T22:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "home": [
+          2,
+          0,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020429.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020429.HTM"
     },
     {
       "id": "2026020425",
