@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:27:14.952129+00:00",
+  "updated_at": "2026-12-01T04:34:52.005952+00:00",
   "games": [
     {
       "id": "2026020430",
@@ -23,6 +23,98 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020430.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020430.HTM"
+    },
+    {
+      "id": "2026020431",
+      "date": "2026-11-30",
+      "label": "Hurricanes @ Rangers",
+      "status": "OFF",
+      "start_time": "2026-12-01T00:00:00Z",
+      "away_score": 5,
+      "home_score": 0,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          3
+        ],
+        "home": [
+          0,
+          0,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020431.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020431.HTM"
+    },
+    {
+      "id": "2026020433",
+      "date": "2026-11-30",
+      "label": "Flyers @ Maple Leafs",
+      "status": "OFF",
+      "start_time": "2026-12-01T00:30:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          1
+        ],
+        "home": [
+          0,
+          2,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020433.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020433.HTM"
+    },
+    {
+      "id": "2026020432",
+      "date": "2026-11-30",
+      "label": "Blue Jackets @ Penguins",
+      "status": "OFF",
+      "start_time": "2026-12-01T00:00:00Z",
+      "away_score": 5,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          3
+        ],
+        "home": [
+          2,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020432.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020432.HTM"
+    },
+    {
+      "id": "2026020434",
+      "date": "2026-11-30",
+      "label": "Blackhawks @ Jets",
+      "status": "OFF",
+      "start_time": "2026-12-01T00:30:00Z",
+      "away_score": 3,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          0,
+          2,
+          1
+        ],
+        "home": [
+          1,
+          1,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020434.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020434.HTM"
     },
     {
       "id": "2026020428",
