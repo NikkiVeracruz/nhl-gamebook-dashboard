@@ -5,7 +5,7 @@
     "2026-11-30",
     "2026-12-01"
   ],
-  "updated_at": "2026-12-01T00:26:27.295788+00:00",
+  "updated_at": "2026-12-01T02:32:16.260118+00:00",
   "games": [
     {
       "id": "2026020429",
@@ -61,14 +61,16 @@
       "id": "2026020434",
       "date": "2026-11-30",
       "label": "Blackhawks @ Jets",
-      "status": "PRE",
-      "start_time": "2026-12-01T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-01T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020434.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020434.HTM"
     },
     {
       "id": "2026020432",
       "date": "2026-11-30",
       "label": "Blue Jackets @ Penguins",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-01T00:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020432.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020432.HTM"
@@ -77,15 +79,17 @@
       "id": "2026020435",
       "date": "2026-11-30",
       "label": "Canadiens @ Mammoth",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-01T02:30:00Z"
     },
     {
       "id": "2026020433",
       "date": "2026-11-30",
       "label": "Flyers @ Maple Leafs",
-      "status": "PRE",
-      "start_time": "2026-12-01T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-01T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020433.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020433.HTM"
     },
     {
       "id": "2026020431",
