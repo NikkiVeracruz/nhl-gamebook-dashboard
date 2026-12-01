@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:34:52.005952+00:00",
+  "updated_at": "2026-12-01T06:50:42.477907+00:00",
   "games": [
     {
       "id": "2026020430",
@@ -69,6 +69,33 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020433.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020433.HTM"
+    },
+    {
+      "id": "2026020435",
+      "date": "2026-11-30",
+      "label": "Canadiens @ Mammoth",
+      "status": "OFF",
+      "start_time": "2026-12-01T02:30:00Z",
+      "away_score": 0,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "home": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020435.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020435.HTM"
     },
     {
       "id": "2026020432",
