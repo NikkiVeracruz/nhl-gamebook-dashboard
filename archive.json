@@ -1,11 +1,34 @@
 {
-  "updated_at": "2026-12-02T02:58:47.366210+00:00",
+  "updated_at": "2026-12-02T03:08:18.667941+00:00",
   "games": [
+    {
+      "id": "2026020437",
+      "date": "2026-12-01",
+      "label": "Sharks @ Devils",
+      "status": "FINAL",
+      "start_time": "2026-12-02T00:30:00Z",
+      "away_score": 2,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          1
+        ],
+        "home": [
+          3,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020437.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020437.HTM"
+    },
     {
       "id": "2026020438",
       "date": "2026-12-01",
       "label": "Panthers @ Islanders",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-02T00:00:00Z",
       "away_score": 6,
       "home_score": 3,
