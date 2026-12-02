@@ -5,7 +5,7 @@
     "2026-12-01",
     "2026-12-02"
   ],
-  "updated_at": "2026-12-02T05:10:53.019121+00:00",
+  "updated_at": "2026-12-02T07:30:12.627625+00:00",
   "games": [
     {
       "id": "2026020434",
@@ -222,8 +222,12 @@
       "id": "2026020444",
       "date": "2026-12-01",
       "label": "Golden Knights @ Kings",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-02T03:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "finish_type": "SO",
+      "final_period": 5,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020444.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020444.HTM"
     },
@@ -290,8 +294,22 @@
       "id": "2026020442",
       "date": "2026-12-01",
       "label": "Stars @ Kraken",
-      "status": "CRIT",
+      "status": "OFF",
       "start_time": "2026-12-02T02:40:00Z",
+      "away_score": 4,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          2,
+          1,
+          1
+        ],
+        "home": [
+          0,
+          1,
+          1
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020442.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020442.HTM"
     },
@@ -299,8 +317,26 @@
       "id": "2026020443",
       "date": "2026-12-01",
       "label": "Wild @ Ducks",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-02T03:00:00Z",
+      "away_score": 5,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          3,
+          1,
+          1
+        ],
+        "home": [
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020443.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020443.HTM"
     },
