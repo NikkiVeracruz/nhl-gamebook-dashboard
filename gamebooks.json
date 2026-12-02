@@ -5,7 +5,7 @@
     "2026-12-01",
     "2026-12-02"
   ],
-  "updated_at": "2026-12-01T09:08:46.211955+00:00",
+  "updated_at": "2026-12-02T00:48:34.069522+00:00",
   "games": [
     {
       "id": "2026020434",
@@ -153,22 +153,26 @@
       "id": "2026020440",
       "date": "2026-12-01",
       "label": "Avalanche @ Bruins",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-02T01:00:00Z"
     },
     {
       "id": "2026020439",
       "date": "2026-12-01",
       "label": "Canucks @ Capitals",
-      "status": "FUT",
-      "start_time": "2026-12-02T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-02T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020439.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020439.HTM"
     },
     {
       "id": "2026020436",
       "date": "2026-12-01",
       "label": "Flames @ Red Wings",
-      "status": "FUT",
-      "start_time": "2026-12-02T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-02T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020436.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020436.HTM"
     },
     {
       "id": "2026020444",
@@ -181,22 +185,26 @@
       "id": "2026020438",
       "date": "2026-12-01",
       "label": "Panthers @ Islanders",
-      "status": "FUT",
-      "start_time": "2026-12-02T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-02T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020438.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020438.HTM"
     },
     {
       "id": "2026020441",
       "date": "2026-12-01",
       "label": "Sabres @ Oilers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-02T01:00:00Z"
     },
     {
       "id": "2026020437",
       "date": "2026-12-01",
       "label": "Sharks @ Devils",
-      "status": "FUT",
-      "start_time": "2026-12-02T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-02T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020437.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020437.HTM"
     },
     {
       "id": "2026020442",
