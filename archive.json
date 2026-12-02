@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02T03:08:18.667941+00:00",
+  "updated_at": "2026-12-02T05:10:53.081047+00:00",
   "games": [
     {
       "id": "2026020437",
       "date": "2026-12-01",
       "label": "Sharks @ Devils",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-02T00:30:00Z",
       "away_score": 2,
       "home_score": 5,
@@ -23,6 +23,19 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020437.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020437.HTM"
+    },
+    {
+      "id": "2026020441",
+      "date": "2026-12-01",
+      "label": "Sabres @ Oilers",
+      "status": "OFF",
+      "start_time": "2026-12-02T01:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "finish_type": "SO",
+      "final_period": 5,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020441.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020441.HTM"
     },
     {
       "id": "2026020438",
@@ -51,7 +64,7 @@
       "id": "2026020436",
       "date": "2026-12-01",
       "label": "Flames @ Red Wings",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-02T00:00:00Z",
       "away_score": 3,
       "home_score": 1,
@@ -74,7 +87,7 @@
       "id": "2026020439",
       "date": "2026-12-01",
       "label": "Canucks @ Capitals",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-02T00:00:00Z",
       "away_score": 0,
       "home_score": 3,
@@ -92,6 +105,29 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020439.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020439.HTM"
+    },
+    {
+      "id": "2026020440",
+      "date": "2026-12-01",
+      "label": "Avalanche @ Bruins",
+      "status": "OFF",
+      "start_time": "2026-12-02T01:00:00Z",
+      "away_score": 6,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          2,
+          3
+        ],
+        "home": [
+          1,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020440.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020440.HTM"
     },
     {
       "id": "2026020430",
