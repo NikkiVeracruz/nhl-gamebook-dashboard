@@ -5,7 +5,7 @@
     "2026-12-02",
     "2026-12-03"
   ],
-  "updated_at": "2026-12-03T00:24:18.194893+00:00",
+  "updated_at": "2026-12-03T03:01:01.979544+00:00",
   "games": [
     {
       "id": "2026020440",
@@ -202,22 +202,28 @@
       "id": "2026020447",
       "date": "2026-12-02",
       "label": "Jets @ Mammoth",
-      "status": "FUT",
-      "start_time": "2026-12-03T02:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-03T02:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020447.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020447.HTM"
     },
     {
       "id": "2026020445",
       "date": "2026-12-02",
       "label": "Lightning @ Canadiens",
-      "status": "PRE",
-      "start_time": "2026-12-03T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-03T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020445.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020445.HTM"
     },
     {
       "id": "2026020446",
       "date": "2026-12-02",
       "label": "Penguins @ Blues",
-      "status": "FUT",
-      "start_time": "2026-12-03T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-03T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020446.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020446.HTM"
     },
     {
       "id": "2026020450",
