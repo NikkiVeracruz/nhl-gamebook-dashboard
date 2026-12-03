@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:08:34.109458+00:00",
+  "updated_at": "2026-12-03T07:04:08.363415+00:00",
   "games": [
     {
       "id": "2026020446",
@@ -46,6 +46,19 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020445.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020445.HTM"
+    },
+    {
+      "id": "2026020447",
+      "date": "2026-12-02",
+      "label": "Jets @ Mammoth",
+      "status": "OFF",
+      "start_time": "2026-12-03T02:30:00Z",
+      "away_score": 5,
+      "home_score": 6,
+      "finish_type": "SO",
+      "final_period": 5,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020447.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020447.HTM"
     },
     {
       "id": "2026020443",
