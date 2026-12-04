@@ -5,7 +5,7 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "updated_at": "2026-12-04T00:21:45.772184+00:00",
+  "updated_at": "2026-12-04T01:57:22.876590+00:00",
   "games": [
     {
       "id": "2026020447",
@@ -79,8 +79,10 @@
       "id": "2026020454",
       "date": "2026-12-03",
       "label": "Blackhawks @ Predators",
-      "status": "FUT",
-      "start_time": "2026-12-04T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-04T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020454.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020454.HTM"
     },
     {
       "id": "2026020453",
@@ -95,8 +97,10 @@
       "id": "2026020456",
       "date": "2026-12-03",
       "label": "Capitals @ Oilers",
-      "status": "FUT",
-      "start_time": "2026-12-04T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-04T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020456.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020456.HTM"
     },
     {
       "id": "2026020449",
@@ -111,8 +115,10 @@
       "id": "2026020452",
       "date": "2026-12-03",
       "label": "Islanders @ Flyers",
-      "status": "PRE",
-      "start_time": "2026-12-04T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-04T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020452.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020452.HTM"
     },
     {
       "id": "2026020458",
@@ -134,8 +140,10 @@
       "id": "2026020455",
       "date": "2026-12-03",
       "label": "Sabres @ Flames",
-      "status": "FUT",
-      "start_time": "2026-12-04T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-04T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020455.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020455.HTM"
     },
     {
       "id": "2026020451",
