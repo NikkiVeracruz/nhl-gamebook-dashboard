@@ -5,7 +5,7 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "updated_at": "2026-12-04T05:12:35.935457+00:00",
+  "updated_at": "2026-12-04T06:14:33.428875+00:00",
   "games": [
     {
       "id": "2026020447",
@@ -208,8 +208,22 @@
       "id": "2026020458",
       "date": "2026-12-03",
       "label": "Mammoth @ Golden Knights",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-04T03:00:00Z",
+      "away_score": 1,
+      "home_score": 6,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          0
+        ],
+        "home": [
+          2,
+          1,
+          3
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020458.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020458.HTM"
     },
@@ -286,8 +300,22 @@
       "id": "2026020457",
       "date": "2026-12-03",
       "label": "Stars @ Kraken",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-04T03:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          1
+        ],
+        "home": [
+          2,
+          2,
+          0
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020457.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020457.HTM"
     },
@@ -295,8 +323,22 @@
       "id": "2026020459",
       "date": "2026-12-03",
       "label": "Wild @ Kings",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-04T03:00:00Z",
+      "away_score": 5,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          3
+        ],
+        "home": [
+          0,
+          1,
+          2
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020459.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020459.HTM"
     },
