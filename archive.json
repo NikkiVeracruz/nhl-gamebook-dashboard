@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T06:14:33.475579+00:00",
+  "updated_at": "2026-12-04T07:43:50.939981+00:00",
   "games": [
     {
       "id": "2026020459",
       "date": "2026-12-03",
       "label": "Wild @ Kings",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-04T03:00:00Z",
       "away_score": 5,
       "home_score": 3,
@@ -120,7 +120,7 @@
       "id": "2026020458",
       "date": "2026-12-03",
       "label": "Mammoth @ Golden Knights",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-04T03:00:00Z",
       "away_score": 1,
       "home_score": 6,
