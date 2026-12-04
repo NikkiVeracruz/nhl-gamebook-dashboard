@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:01:49.711422+00:00",
+  "updated_at": "2026-12-04T05:12:35.983333+00:00",
   "games": [
     {
       "id": "2026020451",
@@ -28,7 +28,7 @@
       "id": "2026020455",
       "date": "2026-12-03",
       "label": "Sabres @ Flames",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-04T01:00:00Z",
       "away_score": 4,
       "home_score": 0,
@@ -120,7 +120,7 @@
       "id": "2026020456",
       "date": "2026-12-03",
       "label": "Capitals @ Oilers",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-04T01:00:00Z",
       "away_score": 2,
       "home_score": 4,
@@ -166,7 +166,7 @@
       "id": "2026020454",
       "date": "2026-12-03",
       "label": "Blackhawks @ Predators",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-04T01:00:00Z",
       "away_score": 0,
       "home_score": 6,
