@@ -51,7 +51,7 @@ jobs:
         run: python adaptive_monitor.py heartbeat NHL
       - name: Block any loss of previously archived games or report links
         if: steps.demand.outputs.active == 'true'
-        run: python tests/archive_integrity_gate.py archive.json
+        run: python tests/archive_integrity_gate.py archive.json --live
       - name: Publish report availability
         if: steps.demand.outputs.active == 'true'
         run: |
@@ -65,7 +65,7 @@ jobs:
               echo "Remote changed; rebasing and retrying push ($attempt)"
               git pull --rebase -X theirs origin main
               # Re-check against the freshly fetched remote after conflict resolution.
-              python tests/archive_integrity_gate.py archive.json --baseline-ref FETCH_HEAD
+              python tests/archive_integrity_gate.py archive.json --baseline-ref FETCH_HEAD --live
               sleep 2
             done
             echo "Could not publish after retries" >&2
