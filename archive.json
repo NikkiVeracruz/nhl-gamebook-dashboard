@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:31:50.013272+00:00",
+  "updated_at": "2026-12-05T23:17:25.441726+00:00",
   "games": [
     {
       "id": "2026020464",
@@ -46,6 +46,52 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020465.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020465.HTM"
+    },
+    {
+      "id": "2026020467",
+      "date": "2026-12-05",
+      "label": "Devils @ Penguins",
+      "status": "FINAL",
+      "start_time": "2026-12-05T20:00:00Z",
+      "away_score": 7,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          3,
+          0,
+          4
+        ],
+        "home": [
+          0,
+          2,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020467.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020467.HTM"
+    },
+    {
+      "id": "2026020468",
+      "date": "2026-12-05",
+      "label": "Capitals @ Flames",
+      "status": "FINAL",
+      "start_time": "2026-12-05T20:30:00Z",
+      "away_score": 10,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          5,
+          4,
+          1
+        ],
+        "home": [
+          2,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020468.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020468.HTM"
     },
     {
       "id": "2026020466",
