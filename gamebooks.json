@@ -5,7 +5,7 @@
     "2026-12-05",
     "2026-12-06"
   ],
-  "updated_at": "2026-12-05T08:40:00.869008+00:00",
+  "updated_at": "2026-12-05T17:33:57.771962+00:00",
   "games": [
     {
       "id": "2026020461",
@@ -166,14 +166,14 @@
       "id": "2026020465",
       "date": "2026-12-05",
       "label": "Panthers @ Canadiens",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-05T18:00:00Z"
     },
     {
       "id": "2026020464",
       "date": "2026-12-05",
       "label": "Red Wings @ Bruins",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-05T18:00:00Z"
     },
     {
