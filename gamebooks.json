@@ -5,7 +5,7 @@
     "2026-12-04",
     "2026-12-05"
   ],
-  "updated_at": "2026-12-05T04:41:03.209193+00:00",
+  "updated_at": "2026-12-05T05:38:40.672487+00:00",
   "games": [
     {
       "id": "2026020450",
@@ -310,7 +310,7 @@
       "id": "2026020463",
       "date": "2026-12-04",
       "label": "Kraken @ Ducks",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-05T03:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020463.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020463.HTM"
@@ -319,7 +319,7 @@
       "id": "2026020462",
       "date": "2026-12-04",
       "label": "Sabres @ Canucks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-05T02:00:00Z",
       "away_score": 6,
       "home_score": 4,
