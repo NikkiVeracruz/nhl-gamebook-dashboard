@@ -5,7 +5,7 @@
     "2026-12-04",
     "2026-12-05"
   ],
-  "updated_at": "2026-12-05T05:38:40.672487+00:00",
+  "updated_at": "2026-12-05T06:33:47.073026+00:00",
   "games": [
     {
       "id": "2026020450",
@@ -310,8 +310,22 @@
       "id": "2026020463",
       "date": "2026-12-04",
       "label": "Kraken @ Ducks",
-      "status": "CRIT",
+      "status": "OFF",
       "start_time": "2026-12-05T03:00:00Z",
+      "away_score": 4,
+      "home_score": 7,
+      "period_scores": {
+        "away": [
+          2,
+          1,
+          1
+        ],
+        "home": [
+          3,
+          2,
+          2
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020463.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020463.HTM"
     },
