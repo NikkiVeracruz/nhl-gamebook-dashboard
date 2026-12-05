@@ -5,7 +5,7 @@
     "2026-12-05",
     "2026-12-06"
   ],
-  "updated_at": "2026-12-05T21:05:48.673269+00:00",
+  "updated_at": "2026-12-05T21:51:43.017101+00:00",
   "games": [
     {
       "id": "2026020461",
@@ -110,8 +110,22 @@
       "id": "2026020466",
       "date": "2026-12-05",
       "label": "Blue Jackets @ Predators",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-05T19:00:00Z",
+      "away_score": 2,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          1
+        ],
+        "home": [
+          1,
+          0,
+          0
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020466.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020466.HTM"
     },
@@ -172,7 +186,7 @@
       "id": "2026020465",
       "date": "2026-12-05",
       "label": "Panthers @ Canadiens",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-05T18:00:00Z",
       "away_score": 2,
       "home_score": 4,
@@ -195,7 +209,7 @@
       "id": "2026020464",
       "date": "2026-12-05",
       "label": "Red Wings @ Bruins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-05T18:00:00Z",
       "away_score": 3,
       "home_score": 6,
