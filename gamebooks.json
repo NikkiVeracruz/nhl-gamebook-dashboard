@@ -5,7 +5,7 @@
     "2026-12-04",
     "2026-12-05"
   ],
-  "updated_at": "2026-12-05T01:25:47.608184+00:00",
+  "updated_at": "2026-12-05T02:40:39.287901+00:00",
   "games": [
     {
       "id": "2026020450",
@@ -296,21 +296,23 @@
       "id": "2026020463",
       "date": "2026-12-04",
       "label": "Kraken @ Ducks",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-05T03:00:00Z"
     },
     {
       "id": "2026020462",
       "date": "2026-12-04",
       "label": "Sabres @ Canucks",
-      "status": "FUT",
-      "start_time": "2026-12-05T02:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-05T02:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020462.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020462.HTM"
     },
     {
       "id": "2026020460",
       "date": "2026-12-04",
       "label": "Sharks @ Islanders",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-05T00:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020460.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020460.HTM"
