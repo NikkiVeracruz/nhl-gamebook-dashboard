@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:51:43.081975+00:00",
+  "updated_at": "2026-12-05T22:31:50.013272+00:00",
   "games": [
     {
       "id": "2026020464",
@@ -51,7 +51,7 @@
       "id": "2026020466",
       "date": "2026-12-05",
       "label": "Blue Jackets @ Predators",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-05T19:00:00Z",
       "away_score": 2,
       "home_score": 1,
