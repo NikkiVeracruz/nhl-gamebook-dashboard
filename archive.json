@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-04T07:43:50.939981+00:00",
+  "updated_at": "2026-12-05T03:42:26.803154+00:00",
   "games": [
+    {
+      "id": "2026020460",
+      "date": "2026-12-04",
+      "label": "Sharks @ Islanders",
+      "status": "OFF",
+      "start_time": "2026-12-05T00:00:00Z",
+      "away_score": 3,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          0,
+          3,
+          0
+        ],
+        "home": [
+          1,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020460.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020460.HTM"
+    },
+    {
+      "id": "2026020461",
+      "date": "2026-12-04",
+      "label": "Blackhawks @ Blues",
+      "status": "FINAL",
+      "start_time": "2026-12-05T01:00:00Z",
+      "away_score": 0,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          0
+        ],
+        "home": [
+          1,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020461.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020461.HTM"
+    },
     {
       "id": "2026020459",
       "date": "2026-12-03",
