@@ -5,7 +5,7 @@
     "2026-12-05",
     "2026-12-06"
   ],
-  "updated_at": "2026-12-05T23:17:25.381138+00:00",
+  "updated_at": "2026-12-06T00:00:10.391482+00:00",
   "games": [
     {
       "id": "2026020461",
@@ -103,7 +103,7 @@
       "id": "2026020470",
       "date": "2026-12-05",
       "label": "Avalanche @ Rangers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-06T00:00:00Z"
     },
     {
@@ -133,7 +133,7 @@
       "id": "2026020468",
       "date": "2026-12-05",
       "label": "Capitals @ Flames",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-05T20:30:00Z",
       "away_score": 10,
       "home_score": 3,
@@ -156,7 +156,7 @@
       "id": "2026020467",
       "date": "2026-12-05",
       "label": "Devils @ Penguins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-05T20:00:00Z",
       "away_score": 7,
       "home_score": 4,
@@ -186,14 +186,14 @@
       "id": "2026020472",
       "date": "2026-12-05",
       "label": "Jets @ Golden Knights",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-06T00:00:00Z"
     },
     {
       "id": "2026020469",
       "date": "2026-12-05",
       "label": "Lightning @ Senators",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-06T00:00:00Z"
     },
     {
@@ -207,7 +207,7 @@
       "id": "2026020471",
       "date": "2026-12-05",
       "label": "Maple Leafs @ Hurricanes",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-06T00:00:00Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:17:25.441726+00:00",
+  "updated_at": "2026-12-06T00:00:10.459287+00:00",
   "games": [
     {
       "id": "2026020464",
@@ -51,7 +51,7 @@
       "id": "2026020467",
       "date": "2026-12-05",
       "label": "Devils @ Penguins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-05T20:00:00Z",
       "away_score": 7,
       "home_score": 4,
@@ -74,7 +74,7 @@
       "id": "2026020468",
       "date": "2026-12-05",
       "label": "Capitals @ Flames",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-05T20:30:00Z",
       "away_score": 10,
       "home_score": 3,
