@@ -5,7 +5,7 @@
     "2026-12-06",
     "2026-12-07"
   ],
-  "updated_at": "2026-12-06T22:00:35.071441+00:00",
+  "updated_at": "2026-12-06T22:46:18.623180+00:00",
   "games": [
     {
       "id": "2026020470",
@@ -309,8 +309,10 @@
       "id": "2026020477",
       "date": "2026-12-06",
       "label": "Predators @ Blues",
-      "status": "PRE",
-      "start_time": "2026-12-06T22:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-06T22:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020477.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020477.HTM"
     },
     {
       "id": "2026020481",
@@ -330,8 +332,26 @@
       "id": "2026020476",
       "date": "2026-12-06",
       "label": "Sharks @ Penguins",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-06T20:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "home": [
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020476.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020476.HTM"
     },

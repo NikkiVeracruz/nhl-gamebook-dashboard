@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-06T06:09:24.467981+00:00",
+  "updated_at": "2026-12-06T22:46:18.687285+00:00",
   "games": [
+    {
+      "id": "2026020476",
+      "date": "2026-12-06",
+      "label": "Sharks @ Penguins",
+      "status": "FINAL",
+      "start_time": "2026-12-06T20:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "home": [
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020476.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020476.HTM"
+    },
     {
       "id": "2026020475",
       "date": "2026-12-05",
