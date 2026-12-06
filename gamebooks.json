@@ -5,7 +5,7 @@
     "2026-12-05",
     "2026-12-06"
   ],
-  "updated_at": "2026-12-06T00:00:10.391482+00:00",
+  "updated_at": "2026-12-06T01:03:52.290930+00:00",
   "games": [
     {
       "id": "2026020461",
@@ -103,8 +103,10 @@
       "id": "2026020470",
       "date": "2026-12-05",
       "label": "Avalanche @ Rangers",
-      "status": "PRE",
-      "start_time": "2026-12-06T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-06T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020470.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020470.HTM"
     },
     {
       "id": "2026020466",
@@ -179,22 +181,26 @@
       "id": "2026020473",
       "date": "2026-12-05",
       "label": "Flyers @ Wild",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-06T01:00:00Z"
     },
     {
       "id": "2026020472",
       "date": "2026-12-05",
       "label": "Jets @ Golden Knights",
-      "status": "PRE",
-      "start_time": "2026-12-06T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-06T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020472.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020472.HTM"
     },
     {
       "id": "2026020469",
       "date": "2026-12-05",
       "label": "Lightning @ Senators",
-      "status": "PRE",
-      "start_time": "2026-12-06T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-06T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020469.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020469.HTM"
     },
     {
       "id": "2026020474",
@@ -207,8 +213,10 @@
       "id": "2026020471",
       "date": "2026-12-05",
       "label": "Maple Leafs @ Hurricanes",
-      "status": "PRE",
-      "start_time": "2026-12-06T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-06T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020471.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020471.HTM"
     },
     {
       "id": "2026020465",
