@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-06T04:10:19.784131+00:00",
+  "updated_at": "2026-12-06T06:09:24.467981+00:00",
   "games": [
+    {
+      "id": "2026020475",
+      "date": "2026-12-05",
+      "label": "Stars @ Canucks",
+      "status": "OFF",
+      "start_time": "2026-12-06T03:00:00Z",
+      "away_score": 5,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          2,
+          2,
+          1
+        ],
+        "home": [
+          0,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020475.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020475.HTM"
+    },
     {
       "id": "2026020464",
       "date": "2026-12-05",
@@ -73,6 +96,29 @@
       "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020471.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020471.HTM"
+    },
+    {
+      "id": "2026020474",
+      "date": "2026-12-05",
+      "label": "Mammoth @ Kings",
+      "status": "OFF",
+      "start_time": "2026-12-06T03:00:00Z",
+      "away_score": 1,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          0
+        ],
+        "home": [
+          3,
+          1,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020474.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020474.HTM"
     },
     {
       "id": "2026020469",
