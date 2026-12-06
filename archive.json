@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06T22:46:18.687285+00:00",
+  "updated_at": "2026-12-06T23:28:37.126771+00:00",
   "games": [
     {
       "id": "2026020476",
       "date": "2026-12-06",
       "label": "Sharks @ Penguins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-06T20:00:00Z",
       "away_score": 2,
       "home_score": 3,
