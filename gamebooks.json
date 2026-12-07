@@ -5,7 +5,7 @@
     "2026-12-07",
     "2026-12-08"
   ],
-  "updated_at": "2026-12-07T09:10:10.072844+00:00",
+  "updated_at": "2026-12-07T18:08:56.996257+00:00",
   "games": [
     {
       "id": "2026020480",
@@ -157,8 +157,10 @@
       "id": "2026020482",
       "date": "2026-12-07",
       "label": "Avalanche @ Islanders",
-      "status": "FUT",
-      "start_time": "2026-12-07T18:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-07T18:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020482.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020482.HTM"
     },
     {
       "id": "2026020483",
