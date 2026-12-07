@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:48:08.240952+00:00",
+  "updated_at": "2026-12-07T04:57:15.115783+00:00",
   "games": [
     {
       "id": "2026020476",
@@ -55,7 +55,7 @@
       "id": "2026020481",
       "date": "2026-12-06",
       "label": "Sabres @ Kraken",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-07T01:00:00Z",
       "away_score": 3,
       "home_score": 5,
@@ -128,7 +128,7 @@
       "id": "2026020480",
       "date": "2026-12-06",
       "label": "Jets @ Ducks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-07T01:00:00Z",
       "away_score": 3,
       "home_score": 4,
