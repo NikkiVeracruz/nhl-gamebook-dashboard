@@ -5,7 +5,7 @@
     "2026-12-06",
     "2026-12-07"
   ],
-  "updated_at": "2026-12-07T01:44:45.061955+00:00",
+  "updated_at": "2026-12-07T02:45:39.783592+00:00",
   "games": [
     {
       "id": "2026020470",
@@ -304,8 +304,22 @@
       "id": "2026020479",
       "date": "2026-12-06",
       "label": "Oilers @ Blackhawks",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-07T00:00:00Z",
+      "away_score": 4,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          0,
+          3,
+          1
+        ],
+        "home": [
+          2,
+          0,
+          0
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020479.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020479.HTM"
     },
@@ -349,7 +363,7 @@
       "id": "2026020478",
       "date": "2026-12-06",
       "label": "Senators @ Canadiens",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-07T00:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020478.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020478.HTM"

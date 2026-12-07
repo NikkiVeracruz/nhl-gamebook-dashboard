@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:44:45.111238+00:00",
+  "updated_at": "2026-12-07T02:45:39.837401+00:00",
   "games": [
     {
       "id": "2026020476",
@@ -54,6 +54,29 @@
       "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020477.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020477.HTM"
+    },
+    {
+      "id": "2026020479",
+      "date": "2026-12-06",
+      "label": "Oilers @ Blackhawks",
+      "status": "FINAL",
+      "start_time": "2026-12-07T00:00:00Z",
+      "away_score": 4,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          0,
+          3,
+          1
+        ],
+        "home": [
+          2,
+          0,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020479.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020479.HTM"
     },
     {
       "id": "2026020475",
