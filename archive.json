@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:45:39.837401+00:00",
+  "updated_at": "2026-12-07T03:48:08.240952+00:00",
   "games": [
     {
       "id": "2026020476",
@@ -27,6 +27,52 @@
       "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020476.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020476.HTM"
+    },
+    {
+      "id": "2026020478",
+      "date": "2026-12-06",
+      "label": "Senators @ Canadiens",
+      "status": "OFF",
+      "start_time": "2026-12-07T00:00:00Z",
+      "away_score": 2,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          2
+        ],
+        "home": [
+          1,
+          0,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020478.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020478.HTM"
+    },
+    {
+      "id": "2026020481",
+      "date": "2026-12-06",
+      "label": "Sabres @ Kraken",
+      "status": "FINAL",
+      "start_time": "2026-12-07T01:00:00Z",
+      "away_score": 3,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          3
+        ],
+        "home": [
+          2,
+          1,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020481.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020481.HTM"
     },
     {
       "id": "2026020477",
@@ -59,7 +105,7 @@
       "id": "2026020479",
       "date": "2026-12-06",
       "label": "Oilers @ Blackhawks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-07T00:00:00Z",
       "away_score": 4,
       "home_score": 2,
@@ -77,6 +123,29 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020479.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020479.HTM"
+    },
+    {
+      "id": "2026020480",
+      "date": "2026-12-06",
+      "label": "Jets @ Ducks",
+      "status": "FINAL",
+      "start_time": "2026-12-07T01:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          2,
+          1,
+          0
+        ],
+        "home": [
+          1,
+          0,
+          3
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020480.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020480.HTM"
     },
     {
       "id": "2026020475",
