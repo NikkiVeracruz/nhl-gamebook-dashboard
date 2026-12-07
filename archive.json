@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:28:37.126771+00:00",
+  "updated_at": "2026-12-07T01:44:45.111238+00:00",
   "games": [
     {
       "id": "2026020476",
@@ -27,6 +27,33 @@
       "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020476.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020476.HTM"
+    },
+    {
+      "id": "2026020477",
+      "date": "2026-12-06",
+      "label": "Predators @ Blues",
+      "status": "OFF",
+      "start_time": "2026-12-06T22:00:00Z",
+      "away_score": 4,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "home": [
+          0,
+          3,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020477.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020477.HTM"
     },
     {
       "id": "2026020475",
