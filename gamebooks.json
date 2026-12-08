@@ -5,7 +5,7 @@
     "2026-12-07",
     "2026-12-08"
   ],
-  "updated_at": "2026-12-07T23:38:25.877378+00:00",
+  "updated_at": "2026-12-08T00:32:09.297355+00:00",
   "games": [
     {
       "id": "2026020480",
@@ -170,8 +170,10 @@
       "id": "2026020483",
       "date": "2026-12-07",
       "label": "Blue Jackets @ Lightning",
-      "status": "PRE",
-      "start_time": "2026-12-08T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-08T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020483.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020483.HTM"
     },
     {
       "id": "2026020485",
@@ -184,8 +186,10 @@
       "id": "2026020484",
       "date": "2026-12-07",
       "label": "Devils @ Rangers",
-      "status": "PRE",
-      "start_time": "2026-12-08T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-08T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020484.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020484.HTM"
     },
     {
       "id": "2026020491",
