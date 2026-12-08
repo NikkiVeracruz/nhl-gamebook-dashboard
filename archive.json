@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:51:06.594277+00:00",
+  "updated_at": "2026-12-08T05:47:01.958782+00:00",
   "games": [
     {
       "id": "2026020484",
@@ -28,7 +28,7 @@
       "id": "2026020485",
       "date": "2026-12-07",
       "label": "Capitals @ Canucks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-08T02:00:00Z",
       "away_score": 4,
       "home_score": 2,
