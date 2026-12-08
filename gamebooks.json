@@ -5,7 +5,7 @@
     "2026-12-08",
     "2026-12-09"
   ],
-  "updated_at": "2026-12-08T08:15:25.674524+00:00",
+  "updated_at": "2026-12-08T23:31:02.507327+00:00",
   "games": [
     {
       "id": "2026020482",
@@ -97,28 +97,28 @@
       "id": "2026020488",
       "date": "2026-12-08",
       "label": "Bruins @ Panthers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-09T00:00:00Z"
     },
     {
       "id": "2026020487",
       "date": "2026-12-08",
       "label": "Ducks @ Senators",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-09T00:00:00Z"
     },
     {
       "id": "2026020492",
       "date": "2026-12-08",
       "label": "Flyers @ Jets",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-09T00:00:00Z"
     },
     {
       "id": "2026020486",
       "date": "2026-12-08",
       "label": "Golden Knights @ Canadiens",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-09T00:00:00Z"
     },
     {
@@ -146,7 +146,7 @@
       "id": "2026020490",
       "date": "2026-12-08",
       "label": "Rangers @ Hurricanes",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-09T00:00:00Z"
     },
     {
