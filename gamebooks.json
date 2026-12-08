@@ -5,7 +5,7 @@
     "2026-12-07",
     "2026-12-08"
   ],
-  "updated_at": "2026-12-08T02:52:16.948358+00:00",
+  "updated_at": "2026-12-08T03:49:05.478576+00:00",
   "games": [
     {
       "id": "2026020480",
@@ -170,8 +170,12 @@
       "id": "2026020483",
       "date": "2026-12-07",
       "label": "Blue Jackets @ Lightning",
-      "status": "CRIT",
+      "status": "OFF",
       "start_time": "2026-12-08T00:00:00Z",
+      "away_score": 3,
+      "home_score": 2,
+      "finish_type": "SO",
+      "final_period": 5,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020483.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020483.HTM"
     },
@@ -188,7 +192,7 @@
       "id": "2026020484",
       "date": "2026-12-07",
       "label": "Devils @ Rangers",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-08T00:00:00Z",
       "away_score": 9,
       "home_score": 2,
