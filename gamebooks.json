@@ -5,7 +5,7 @@
     "2026-12-08",
     "2026-12-09"
   ],
-  "updated_at": "2026-12-09T00:30:51.031958+00:00",
+  "updated_at": "2026-12-09T01:55:32.719076+00:00",
   "games": [
     {
       "id": "2026020482",
@@ -83,15 +83,19 @@
       "id": "2026020491",
       "date": "2026-12-08",
       "label": "Avalanche @ Blues",
-      "status": "PRE",
-      "start_time": "2026-12-09T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-09T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020491.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020491.HTM"
     },
     {
       "id": "2026020489",
       "date": "2026-12-08",
       "label": "Blackhawks @ Penguins",
-      "status": "PRE",
-      "start_time": "2026-12-09T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-09T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020489.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020489.HTM"
     },
     {
       "id": "2026020488",
@@ -140,15 +144,19 @@
       "id": "2026020494",
       "date": "2026-12-08",
       "label": "Oilers @ Wild",
-      "status": "PRE",
-      "start_time": "2026-12-09T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-09T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020494.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020494.HTM"
     },
     {
       "id": "2026020493",
       "date": "2026-12-08",
       "label": "Predators @ Flames",
-      "status": "PRE",
-      "start_time": "2026-12-09T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-09T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020493.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020493.HTM"
     },
     {
       "id": "2026020490",
