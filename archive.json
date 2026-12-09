@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:02:05.874171+00:00",
+  "updated_at": "2026-12-09T07:48:08.855560+00:00",
   "games": [
     {
       "id": "2026020490",
@@ -74,7 +74,7 @@
       "id": "2026020495",
       "date": "2026-12-08",
       "label": "Kraken @ Sharks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-09T03:00:00Z",
       "away_score": 4,
       "home_score": 5,
