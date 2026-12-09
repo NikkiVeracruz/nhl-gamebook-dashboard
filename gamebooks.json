@@ -5,7 +5,7 @@
     "2026-12-08",
     "2026-12-09"
   ],
-  "updated_at": "2026-12-09T01:55:32.719076+00:00",
+  "updated_at": "2026-12-09T02:58:08.422841+00:00",
   "games": [
     {
       "id": "2026020482",
@@ -92,7 +92,7 @@
       "id": "2026020489",
       "date": "2026-12-08",
       "label": "Blackhawks @ Penguins",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-09T00:30:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020489.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020489.HTM"
@@ -101,8 +101,22 @@
       "id": "2026020488",
       "date": "2026-12-08",
       "label": "Bruins @ Panthers",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-09T00:00:00Z",
+      "away_score": 3,
+      "home_score": 7,
+      "period_scores": {
+        "away": [
+          1,
+          2,
+          0
+        ],
+        "home": [
+          1,
+          5,
+          1
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020488.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020488.HTM"
     },
@@ -110,8 +124,22 @@
       "id": "2026020487",
       "date": "2026-12-08",
       "label": "Ducks @ Senators",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-09T00:00:00Z",
+      "away_score": 1,
+      "home_score": 6,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          0
+        ],
+        "home": [
+          1,
+          2,
+          3
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020487.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020487.HTM"
     },
@@ -119,8 +147,22 @@
       "id": "2026020492",
       "date": "2026-12-08",
       "label": "Flyers @ Jets",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-09T00:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          2,
+          0,
+          1
+        ],
+        "home": [
+          2,
+          1,
+          1
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020492.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020492.HTM"
     },
@@ -128,8 +170,22 @@
       "id": "2026020486",
       "date": "2026-12-08",
       "label": "Golden Knights @ Canadiens",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-09T00:00:00Z",
+      "away_score": 5,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          3,
+          2
+        ],
+        "home": [
+          0,
+          2,
+          1
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020486.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020486.HTM"
     },
@@ -137,7 +193,7 @@
       "id": "2026020495",
       "date": "2026-12-08",
       "label": "Kraken @ Sharks",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-09T03:00:00Z"
     },
     {
@@ -162,8 +218,22 @@
       "id": "2026020490",
       "date": "2026-12-08",
       "label": "Rangers @ Hurricanes",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-09T00:00:00Z",
+      "away_score": 0,
+      "home_score": 6,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          0
+        ],
+        "home": [
+          2,
+          1,
+          3
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020490.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020490.HTM"
     },
