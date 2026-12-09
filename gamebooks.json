@@ -5,7 +5,7 @@
     "2026-12-08",
     "2026-12-09"
   ],
-  "updated_at": "2026-12-09T04:23:05.370225+00:00",
+  "updated_at": "2026-12-09T06:02:05.812494+00:00",
   "games": [
     {
       "id": "2026020482",
@@ -221,8 +221,26 @@
       "id": "2026020495",
       "date": "2026-12-08",
       "label": "Kraken @ Sharks",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-09T03:00:00Z",
+      "away_score": 4,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          3,
+          0,
+          1,
+          0
+        ],
+        "home": [
+          1,
+          0,
+          3,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020495.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020495.HTM"
     },
