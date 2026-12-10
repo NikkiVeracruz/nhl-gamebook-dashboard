@@ -5,7 +5,7 @@
     "2026-12-09",
     "2026-12-10"
   ],
-  "updated_at": "2026-12-09T23:38:31.435088+00:00",
+  "updated_at": "2026-12-10T00:45:31.410254+00:00",
   "games": [
     {
       "id": "2026020491",
@@ -245,15 +245,19 @@
       "id": "2026020497",
       "date": "2026-12-09",
       "label": "Maple Leafs @ Stars",
-      "status": "FUT",
-      "start_time": "2026-12-10T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-10T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020497.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020497.HTM"
     },
     {
       "id": "2026020496",
       "date": "2026-12-09",
       "label": "Red Wings @ Devils",
-      "status": "PRE",
-      "start_time": "2026-12-10T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-10T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020496.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020496.HTM"
     },
     {
       "id": "2026020498",
