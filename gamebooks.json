@@ -5,7 +5,7 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "updated_at": "2026-12-10T08:04:48.577827+00:00",
+  "updated_at": "2026-12-10T23:38:41.150602+00:00",
   "games": [
     {
       "id": "2026020497",
@@ -80,7 +80,7 @@
       "id": "2026020506",
       "date": "2026-12-10",
       "label": "Blackhawks @ Jets",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T00:00:00Z"
     },
     {
@@ -94,7 +94,7 @@
       "id": "2026020502",
       "date": "2026-12-10",
       "label": "Bruins @ Lightning",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T00:00:00Z"
     },
     {
@@ -108,35 +108,35 @@
       "id": "2026020500",
       "date": "2026-12-10",
       "label": "Ducks @ Canadiens",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T00:00:00Z"
     },
     {
       "id": "2026020504",
       "date": "2026-12-10",
       "label": "Flames @ Islanders",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T00:00:00Z"
     },
     {
       "id": "2026020501",
       "date": "2026-12-10",
       "label": "Golden Knights @ Senators",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T00:00:00Z"
     },
     {
       "id": "2026020499",
       "date": "2026-12-10",
       "label": "Oilers @ Sabres",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T00:00:00Z"
     },
     {
       "id": "2026020503",
       "date": "2026-12-10",
       "label": "Penguins @ Panthers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T00:00:00Z"
     },
     {
@@ -150,7 +150,7 @@
       "id": "2026020505",
       "date": "2026-12-10",
       "label": "Wild @ Blue Jackets",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T00:00:00Z"
     },
     {
