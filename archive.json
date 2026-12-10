@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10T02:38:00.723989+00:00",
+  "updated_at": "2026-12-10T04:21:23.329172+00:00",
   "games": [
     {
       "id": "2026020496",
       "date": "2026-12-09",
       "label": "Red Wings @ Devils",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-10T00:00:00Z",
       "away_score": 1,
       "home_score": 7,
@@ -23,6 +23,29 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020496.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020496.HTM"
+    },
+    {
+      "id": "2026020497",
+      "date": "2026-12-09",
+      "label": "Maple Leafs @ Stars",
+      "status": "OFF",
+      "start_time": "2026-12-10T00:30:00Z",
+      "away_score": 0,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          0
+        ],
+        "home": [
+          0,
+          2,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020497.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020497.HTM"
     },
     {
       "id": "2026020490",
