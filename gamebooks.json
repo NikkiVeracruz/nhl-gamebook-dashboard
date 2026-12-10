@@ -5,7 +5,7 @@
     "2026-12-09",
     "2026-12-10"
   ],
-  "updated_at": "2026-12-10T04:21:23.235698+00:00",
+  "updated_at": "2026-12-10T06:10:04.020369+00:00",
   "games": [
     {
       "id": "2026020491",
@@ -291,8 +291,22 @@
       "id": "2026020498",
       "date": "2026-12-09",
       "label": "Sharks @ Kings",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-10T02:30:00Z",
+      "away_score": 3,
+      "home_score": 6,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          2
+        ],
+        "home": [
+          3,
+          1,
+          2
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020498.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020498.HTM"
     },
