@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-09T07:48:08.855560+00:00",
+  "updated_at": "2026-12-10T02:38:00.723989+00:00",
   "games": [
+    {
+      "id": "2026020496",
+      "date": "2026-12-09",
+      "label": "Red Wings @ Devils",
+      "status": "FINAL",
+      "start_time": "2026-12-10T00:00:00Z",
+      "away_score": 1,
+      "home_score": 7,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          0
+        ],
+        "home": [
+          4,
+          2,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020496.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020496.HTM"
+    },
     {
       "id": "2026020490",
       "date": "2026-12-08",

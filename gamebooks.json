@@ -5,7 +5,7 @@
     "2026-12-09",
     "2026-12-10"
   ],
-  "updated_at": "2026-12-10T00:45:31.410254+00:00",
+  "updated_at": "2026-12-10T02:38:00.655203+00:00",
   "games": [
     {
       "id": "2026020491",
@@ -254,8 +254,22 @@
       "id": "2026020496",
       "date": "2026-12-09",
       "label": "Red Wings @ Devils",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-10T00:00:00Z",
+      "away_score": 1,
+      "home_score": 7,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          0
+        ],
+        "home": [
+          4,
+          2,
+          1
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020496.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020496.HTM"
     },
@@ -263,7 +277,7 @@
       "id": "2026020498",
       "date": "2026-12-09",
       "label": "Sharks @ Kings",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-10T02:30:00Z"
     },
     {
