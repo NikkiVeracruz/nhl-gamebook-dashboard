@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:48:54.136158+00:00",
+  "updated_at": "2026-12-11T07:20:11.704565+00:00",
   "games": [
     {
       "id": "2026020505",
@@ -170,7 +170,7 @@
       "id": "2026020509",
       "date": "2026-12-10",
       "label": "Capitals @ Kraken",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-11T02:30:00Z",
       "away_score": 6,
       "home_score": 3,
