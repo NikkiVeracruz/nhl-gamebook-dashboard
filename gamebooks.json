@@ -5,7 +5,7 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "updated_at": "2026-12-11T00:44:55.456733+00:00",
+  "updated_at": "2026-12-11T02:30:37.747026+00:00",
   "games": [
     {
       "id": "2026020497",
@@ -80,7 +80,7 @@
       "id": "2026020506",
       "date": "2026-12-10",
       "label": "Blackhawks @ Jets",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-11T00:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020506.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020506.HTM"
@@ -89,8 +89,10 @@
       "id": "2026020507",
       "date": "2026-12-10",
       "label": "Blues @ Mammoth",
-      "status": "FUT",
-      "start_time": "2026-12-11T02:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-11T02:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020507.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020507.HTM"
     },
     {
       "id": "2026020502",
@@ -105,14 +107,14 @@
       "id": "2026020509",
       "date": "2026-12-10",
       "label": "Capitals @ Kraken",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-11T02:30:00Z"
     },
     {
       "id": "2026020500",
       "date": "2026-12-10",
       "label": "Ducks @ Canadiens",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-11T00:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020500.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020500.HTM"
@@ -130,7 +132,7 @@
       "id": "2026020501",
       "date": "2026-12-10",
       "label": "Golden Knights @ Senators",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-11T00:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020501.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020501.HTM"
@@ -139,7 +141,7 @@
       "id": "2026020499",
       "date": "2026-12-10",
       "label": "Oilers @ Sabres",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-11T00:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020499.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020499.HTM"
@@ -157,8 +159,10 @@
       "id": "2026020508",
       "date": "2026-12-10",
       "label": "Predators @ Canucks",
-      "status": "FUT",
-      "start_time": "2026-12-11T02:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-11T02:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020508.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020508.HTM"
     },
     {
       "id": "2026020505",
