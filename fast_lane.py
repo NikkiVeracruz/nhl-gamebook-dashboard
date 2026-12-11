@@ -269,7 +269,7 @@ class NhlAdapter:
 REGISTRY = {
     "NHL": (Plan("NHL", "gamebooks.json", "archive.json",
                  opens=timedelta(hours=1, minutes=45), closes=timedelta(hours=6),
-                 interval=60, budget=40 * 60, grace=45), NhlAdapter()),
+                 interval=60, budget=20 * 60, grace=45), NhlAdapter()),
 }
 
 if __name__ == "__main__":

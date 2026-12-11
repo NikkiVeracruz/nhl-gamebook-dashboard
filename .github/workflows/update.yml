@@ -18,7 +18,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -46,7 +46,7 @@ jobs:
         id: fastlane
         if: steps.demand.outputs.active == 'true' && (github.event_name == 'schedule' || inputs.fast_lane == 'on') && vars.FAST_LANE != 'off'
         continue-on-error: true
-        timeout-minutes: 45
+        timeout-minutes: 25
         run: python fast_lane.py wait NHL
       - name: Game-night fast lane - bring this run up to date after waiting
         if: steps.fastlane.outputs.waited == 'true'

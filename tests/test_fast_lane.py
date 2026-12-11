@@ -389,7 +389,7 @@ class NhlAdapterTests(unittest.TestCase):
     def test_real_feed_loads_and_plan_is_conservative(self):
         p = fl.REGISTRY["NHL"][0]
         self.assertIsInstance(fl.load_games(p.feed), list)
-        self.assertLessEqual(p.budget, 40 * 60)
+        self.assertLessEqual(p.budget, 20 * 60)       # monitor still runs at least every ~25 min
         self.assertGreaterEqual(p.interval, 60)
 
 
@@ -411,7 +411,7 @@ class WorkflowWiringTests(unittest.TestCase):
         self.assertEqual(order, sorted(order))
         wait_step = text[text.rindex("      - name:", 0, order[1]):order[1]]
         self.assertIn("continue-on-error: true", wait_step)
-        self.assertIn("timeout-minutes: 45", wait_step)
+        self.assertIn("timeout-minutes: 25", wait_step)
         self.assertNotIn("secrets.", wait_step)
         refresh = text.index("git reset --hard FETCH_HEAD")
         self.assertTrue(order[1] < refresh < order[2])
@@ -424,7 +424,7 @@ class WorkflowWiringTests(unittest.TestCase):
         self.assertIn("cancel-in-progress: false", text)
         self.assertIn("python tests/archive_integrity_gate.py", text)
         timeout = int(next(l for l in text.splitlines() if l.strip().startswith("timeout-minutes:")).split(":")[1])
-        self.assertGreaterEqual(timeout, self.old_timeout + 45)
+        self.assertGreaterEqual(timeout, self.old_timeout + 30)
 
     def test_manual_runs_do_not_wait_unless_asked(self):
         text = self.text()
