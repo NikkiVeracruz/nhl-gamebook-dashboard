@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-12T21:48:20.610591+00:00",
+  "updated_at": "2026-12-12T23:44:22.083406+00:00",
   "games": [
     {
       "id": "2026020511",
@@ -178,22 +178,36 @@
       "id": "2026020518",
       "date": "2026-12-12",
       "label": "Ducks @ Sabres",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-13T00:00:00Z"
     },
     {
       "id": "2026020519",
       "date": "2026-12-12",
       "label": "Golden Knights @ Maple Leafs",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-13T00:00:00Z"
     },
     {
       "id": "2026020517",
       "date": "2026-12-12",
       "label": "Jets @ Wild",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-12T20:30:00Z",
+      "away_score": 1,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          0
+        ],
+        "home": [
+          2,
+          0,
+          1
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020517.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020517.HTM"
     },
@@ -201,29 +215,33 @@
       "id": "2026020522",
       "date": "2026-12-12",
       "label": "Mammoth @ Blackhawks",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-13T00:00:00Z"
     },
     {
       "id": "2026020520",
       "date": "2026-12-12",
       "label": "Oilers @ Senators",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-13T00:00:00Z"
     },
     {
       "id": "2026020521",
       "date": "2026-12-12",
       "label": "Panthers @ Red Wings",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-13T00:00:00Z"
     },
     {
       "id": "2026020516",
       "date": "2026-12-12",
       "label": "Penguins @ Lightning",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-12T20:30:00Z",
+      "away_score": 2,
+      "home_score": 1,
+      "finish_type": "SO",
+      "final_period": 5,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020516.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020516.HTM"
     },

@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-12T21:48:20.667597+00:00",
+  "updated_at": "2026-12-12T23:44:22.132826+00:00",
   "games": [
+    {
+      "id": "2026020516",
+      "date": "2026-12-12",
+      "label": "Penguins @ Lightning",
+      "status": "FINAL",
+      "start_time": "2026-12-12T20:30:00Z",
+      "away_score": 2,
+      "home_score": 1,
+      "finish_type": "SO",
+      "final_period": 5,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020516.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020516.HTM"
+    },
+    {
+      "id": "2026020517",
+      "date": "2026-12-12",
+      "label": "Jets @ Wild",
+      "status": "FINAL",
+      "start_time": "2026-12-12T20:30:00Z",
+      "away_score": 1,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          0
+        ],
+        "home": [
+          2,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020517.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020517.HTM"
+    },
     {
       "id": "2026020514",
       "date": "2026-12-12",
