@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-11T07:20:11.704565+00:00",
+  "updated_at": "2026-12-12T03:20:14.517144+00:00",
   "games": [
+    {
+      "id": "2026020510",
+      "date": "2026-12-11",
+      "label": "Rangers @ Red Wings",
+      "status": "OFF",
+      "start_time": "2026-12-12T00:00:00Z",
+      "away_score": 5,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          3,
+          1,
+          0,
+          1
+        ],
+        "home": [
+          0,
+          3,
+          1,
+          0
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020510.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020510.HTM"
+    },
+    {
+      "id": "2026020512",
+      "date": "2026-12-11",
+      "label": "Islanders @ Hurricanes",
+      "status": "OFF",
+      "start_time": "2026-12-12T00:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "home": [
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020512.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020512.HTM"
+    },
+    {
+      "id": "2026020511",
+      "date": "2026-12-11",
+      "label": "Flames @ Flyers",
+      "status": "OFF",
+      "start_time": "2026-12-12T00:00:00Z",
+      "away_score": 0,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          0
+        ],
+        "home": [
+          2,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020511.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020511.HTM"
+    },
     {
       "id": "2026020505",
       "date": "2026-12-10",
