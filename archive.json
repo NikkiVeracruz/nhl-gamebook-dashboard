@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-12T08:00:54.634075+00:00",
+  "updated_at": "2026-12-12T20:44:27.472899+00:00",
   "games": [
+    {
+      "id": "2026020514",
+      "date": "2026-12-12",
+      "label": "Devils @ Bruins",
+      "status": "FINAL",
+      "start_time": "2026-12-12T18:00:00Z",
+      "away_score": 5,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          2,
+          3,
+          0
+        ],
+        "home": [
+          1,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020514.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020514.HTM"
+    },
+    {
+      "id": "2026020515",
+      "date": "2026-12-12",
+      "label": "Canadiens @ Blue Jackets",
+      "status": "FINAL",
+      "start_time": "2026-12-12T18:00:00Z",
+      "away_score": 5,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          2,
+          0,
+          3
+        ],
+        "home": [
+          1,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020515.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020515.HTM"
+    },
     {
       "id": "2026020510",
       "date": "2026-12-11",
