@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:20:14.517144+00:00",
+  "updated_at": "2026-12-12T06:17:47.224446+00:00",
   "games": [
     {
       "id": "2026020510",
@@ -27,6 +27,29 @@
       "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020510.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020510.HTM"
+    },
+    {
+      "id": "2026020513",
+      "date": "2026-12-11",
+      "label": "Kings @ Sharks",
+      "status": "FINAL",
+      "start_time": "2026-12-12T03:00:00Z",
+      "away_score": 2,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0
+        ],
+        "home": [
+          1,
+          2,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020513.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020513.HTM"
     },
     {
       "id": "2026020512",
