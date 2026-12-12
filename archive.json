@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:17:47.224446+00:00",
+  "updated_at": "2026-12-12T08:00:54.634075+00:00",
   "games": [
     {
       "id": "2026020510",
@@ -32,7 +32,7 @@
       "id": "2026020513",
       "date": "2026-12-11",
       "label": "Kings @ Sharks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-12T03:00:00Z",
       "away_score": 2,
       "home_score": 5,
