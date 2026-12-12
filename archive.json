@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T20:44:27.472899+00:00",
+  "updated_at": "2026-12-12T21:48:20.667597+00:00",
   "games": [
     {
       "id": "2026020514",
       "date": "2026-12-12",
       "label": "Devils @ Bruins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-12T18:00:00Z",
       "away_score": 5,
       "home_score": 3,
@@ -28,7 +28,7 @@
       "id": "2026020515",
       "date": "2026-12-12",
       "label": "Canadiens @ Blue Jackets",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-12T18:00:00Z",
       "away_score": 5,
       "home_score": 2,
