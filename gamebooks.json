@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-12T23:44:22.083406+00:00",
+  "updated_at": "2026-12-13T00:57:28.476046+00:00",
   "games": [
     {
       "id": "2026020511",
@@ -111,7 +111,7 @@
       "id": "2026020523",
       "date": "2026-12-12",
       "label": "Blues @ Stars",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-13T01:00:00Z"
     },
     {
@@ -178,21 +178,25 @@
       "id": "2026020518",
       "date": "2026-12-12",
       "label": "Ducks @ Sabres",
-      "status": "PRE",
-      "start_time": "2026-12-13T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-13T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020518.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020518.HTM"
     },
     {
       "id": "2026020519",
       "date": "2026-12-12",
       "label": "Golden Knights @ Maple Leafs",
-      "status": "PRE",
-      "start_time": "2026-12-13T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-13T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020519.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020519.HTM"
     },
     {
       "id": "2026020517",
       "date": "2026-12-12",
       "label": "Jets @ Wild",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-12T20:30:00Z",
       "away_score": 1,
       "home_score": 3,
@@ -215,28 +219,34 @@
       "id": "2026020522",
       "date": "2026-12-12",
       "label": "Mammoth @ Blackhawks",
-      "status": "PRE",
-      "start_time": "2026-12-13T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-13T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020522.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020522.HTM"
     },
     {
       "id": "2026020520",
       "date": "2026-12-12",
       "label": "Oilers @ Senators",
-      "status": "PRE",
-      "start_time": "2026-12-13T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-13T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020520.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020520.HTM"
     },
     {
       "id": "2026020521",
       "date": "2026-12-12",
       "label": "Panthers @ Red Wings",
-      "status": "PRE",
-      "start_time": "2026-12-13T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-13T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020521.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020521.HTM"
     },
     {
       "id": "2026020516",
       "date": "2026-12-12",
       "label": "Penguins @ Lightning",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-12T20:30:00Z",
       "away_score": 2,
       "home_score": 1,

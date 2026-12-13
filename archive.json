@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T23:44:22.132826+00:00",
+  "updated_at": "2026-12-13T00:57:28.542913+00:00",
   "games": [
     {
       "id": "2026020516",
       "date": "2026-12-12",
       "label": "Penguins @ Lightning",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-12T20:30:00Z",
       "away_score": 2,
       "home_score": 1,
@@ -18,7 +18,7 @@
       "id": "2026020517",
       "date": "2026-12-12",
       "label": "Jets @ Wild",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-12T20:30:00Z",
       "away_score": 1,
       "home_score": 3,
