@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-13T06:40:42.074316+00:00",
+  "updated_at": "2026-12-13T21:36:21.800427+00:00",
   "games": [
+    {
+      "id": "2026020527",
+      "date": "2026-12-13",
+      "label": "Bruins @ Hurricanes",
+      "status": "OFF",
+      "start_time": "2026-12-13T18:00:00Z",
+      "away_score": 1,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          0
+        ],
+        "home": [
+          1,
+          2,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020527.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020527.HTM"
+    },
     {
       "id": "2026020526",
       "date": "2026-12-12",
