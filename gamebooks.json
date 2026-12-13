@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-13T18:13:37.140495+00:00",
+  "updated_at": "2026-12-13T20:31:37.527302+00:00",
   "games": [
     {
       "id": "2026020523",
@@ -313,7 +313,7 @@
       "id": "2026020527",
       "date": "2026-12-13",
       "label": "Bruins @ Hurricanes",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-13T18:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020527.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020527.HTM"
