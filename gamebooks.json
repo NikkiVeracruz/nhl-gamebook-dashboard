@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-13T23:36:48.365225+00:00",
+  "updated_at": "2026-12-14T00:39:31.517806+00:00",
   "games": [
     {
       "id": "2026020523",
@@ -338,14 +338,16 @@
       "id": "2026020529",
       "date": "2026-12-13",
       "label": "Ducks @ Maple Leafs",
-      "status": "PRE",
-      "start_time": "2026-12-14T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-14T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020529.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020529.HTM"
     },
     {
       "id": "2026020530",
       "date": "2026-12-13",
       "label": "Lightning @ Blues",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-14T01:00:00Z"
     },
     {
