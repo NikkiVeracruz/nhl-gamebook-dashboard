@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-14T02:56:05.020991+00:00",
+  "updated_at": "2026-12-14T04:21:37.742294+00:00",
   "games": [
     {
       "id": "2026020523",
@@ -352,7 +352,7 @@
       "id": "2026020529",
       "date": "2026-12-13",
       "label": "Ducks @ Maple Leafs",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-14T00:00:00Z",
       "away_score": 4,
       "home_score": 3,
@@ -375,8 +375,22 @@
       "id": "2026020530",
       "date": "2026-12-13",
       "label": "Lightning @ Blues",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-14T01:00:00Z",
+      "away_score": 7,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          1,
+          4,
+          2
+        ],
+        "home": [
+          2,
+          0,
+          0
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020530.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020530.HTM"
     },
