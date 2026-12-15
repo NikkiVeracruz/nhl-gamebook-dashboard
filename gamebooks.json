@@ -5,7 +5,7 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "updated_at": "2026-12-14T23:55:59.126932+00:00",
+  "updated_at": "2026-12-15T01:15:28.620363+00:00",
   "games": [
     {
       "id": "2026020528",
@@ -117,15 +117,19 @@
       "id": "2026020533",
       "date": "2026-12-14",
       "label": "Oilers @ Canadiens",
-      "status": "FUT",
-      "start_time": "2026-12-15T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-15T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020533.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020533.HTM"
     },
     {
       "id": "2026020532",
       "date": "2026-12-14",
       "label": "Panthers @ Flyers",
-      "status": "PRE",
-      "start_time": "2026-12-15T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-15T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020532.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020532.HTM"
     },
     {
       "id": "2026020531",
