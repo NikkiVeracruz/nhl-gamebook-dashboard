@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:50:12.993806+00:00",
+  "updated_at": "2026-12-15T02:59:31.024919+00:00",
   "games": [
     {
       "id": "2026020531",
@@ -27,6 +27,19 @@
       "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020531.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020531.HTM"
+    },
+    {
+      "id": "2026020532",
+      "date": "2026-12-14",
+      "label": "Panthers @ Flyers",
+      "status": "FINAL",
+      "start_time": "2026-12-15T00:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "finish_type": "SO",
+      "final_period": 5,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020532.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020532.HTM"
     },
     {
       "id": "2026020530",
