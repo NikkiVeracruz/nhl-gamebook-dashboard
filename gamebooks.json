@@ -1,104 +1,12 @@
 {
-  "window_label": "Dec 13, 2026 – Dec 15, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 14, 2026 – Dec 16, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
-  "updated_at": "2026-12-15T06:20:06.289685+00:00",
+  "updated_at": "2026-12-15T08:25:51.336700+00:00",
   "games": [
-    {
-      "id": "2026020528",
-      "date": "2026-12-13",
-      "label": "Blue Jackets @ Rangers",
-      "status": "OFF",
-      "start_time": "2026-12-13T23:00:00Z",
-      "away_score": 1,
-      "home_score": 2,
-      "period_scores": {
-        "away": [
-          1,
-          0,
-          0
-        ],
-        "home": [
-          0,
-          1,
-          1
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020528.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020528.HTM"
-    },
-    {
-      "id": "2026020527",
-      "date": "2026-12-13",
-      "label": "Bruins @ Hurricanes",
-      "status": "OFF",
-      "start_time": "2026-12-13T18:00:00Z",
-      "away_score": 1,
-      "home_score": 4,
-      "period_scores": {
-        "away": [
-          1,
-          0,
-          0
-        ],
-        "home": [
-          1,
-          2,
-          1
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020527.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020527.HTM"
-    },
-    {
-      "id": "2026020529",
-      "date": "2026-12-13",
-      "label": "Ducks @ Maple Leafs",
-      "status": "OFF",
-      "start_time": "2026-12-14T00:00:00Z",
-      "away_score": 4,
-      "home_score": 3,
-      "period_scores": {
-        "away": [
-          1,
-          2,
-          1
-        ],
-        "home": [
-          1,
-          0,
-          2
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020529.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020529.HTM"
-    },
-    {
-      "id": "2026020530",
-      "date": "2026-12-13",
-      "label": "Lightning @ Blues",
-      "status": "OFF",
-      "start_time": "2026-12-14T01:00:00Z",
-      "away_score": 7,
-      "home_score": 2,
-      "period_scores": {
-        "away": [
-          1,
-          4,
-          2
-        ],
-        "home": [
-          2,
-          0,
-          0
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020530.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020530.HTM"
-    },
     {
       "id": "2026020535",
       "date": "2026-12-14",
@@ -288,6 +196,34 @@
       "label": "Rangers @ Devils",
       "status": "FUT",
       "start_time": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "2026020549",
+      "date": "2026-12-16",
+      "label": "Canucks @ Ducks",
+      "status": "FUT",
+      "start_time": "2026-12-17T02:00:00Z"
+    },
+    {
+      "id": "2026020548",
+      "date": "2026-12-16",
+      "label": "Islanders @ Avalanche",
+      "status": "FUT",
+      "start_time": "2026-12-17T02:00:00Z"
+    },
+    {
+      "id": "2026020547",
+      "date": "2026-12-16",
+      "label": "Rangers @ Flyers",
+      "status": "FUT",
+      "start_time": "2026-12-17T00:30:00Z"
+    },
+    {
+      "id": "2026020550",
+      "date": "2026-12-16",
+      "label": "Sharks @ Golden Knights",
+      "status": "FUT",
+      "start_time": "2026-12-17T03:00:00Z"
     }
   ]
 }
