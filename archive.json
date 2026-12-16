@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T02:56:36.347403+00:00",
+  "updated_at": "2026-12-16T03:34:35.852827+00:00",
   "games": [
     {
       "id": "2026020539",
       "date": "2026-12-15",
       "label": "Rangers @ Devils",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-16T00:00:00Z",
       "away_score": 3,
       "home_score": 2,
@@ -28,7 +28,7 @@
       "id": "2026020536",
       "date": "2026-12-15",
       "label": "Panthers @ Bruins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-16T00:00:00Z",
       "away_score": 3,
       "home_score": 4,
@@ -75,10 +75,33 @@
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020540.HTM"
     },
     {
+      "id": "2026020538",
+      "date": "2026-12-15",
+      "label": "Kings @ Red Wings",
+      "status": "FINAL",
+      "start_time": "2026-12-16T00:30:00Z",
+      "away_score": 0,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          0
+        ],
+        "home": [
+          0,
+          3,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020538.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020538.HTM"
+    },
+    {
       "id": "2026020541",
       "date": "2026-12-15",
       "label": "Hurricanes @ Blue Jackets",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-16T00:00:00Z",
       "away_score": 8,
       "home_score": 2,
