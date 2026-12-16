@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:42:10.325293+00:00",
+  "updated_at": "2026-12-16T06:23:23.925911+00:00",
   "games": [
     {
       "id": "2026020539",
@@ -241,7 +241,7 @@
       "id": "2026020546",
       "date": "2026-12-15",
       "label": "Capitals @ Stars",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-16T02:30:00Z",
       "away_score": 3,
       "home_score": 1,
