@@ -5,7 +5,7 @@
     "2026-12-15",
     "2026-12-16"
   ],
-  "updated_at": "2026-12-15T08:25:51.336700+00:00",
+  "updated_at": "2026-12-16T00:10:19.402974+00:00",
   "games": [
     {
       "id": "2026020535",
@@ -131,15 +131,19 @@
       "id": "2026020537",
       "date": "2026-12-15",
       "label": "Flames @ Sabres",
-      "status": "FUT",
-      "start_time": "2026-12-16T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020537.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020537.HTM"
     },
     {
       "id": "2026020541",
       "date": "2026-12-15",
       "label": "Hurricanes @ Blue Jackets",
-      "status": "FUT",
-      "start_time": "2026-12-16T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020541.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020541.HTM"
     },
     {
       "id": "2026020545",
@@ -159,7 +163,7 @@
       "id": "2026020538",
       "date": "2026-12-15",
       "label": "Kings @ Red Wings",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-16T00:30:00Z"
     },
     {
@@ -173,8 +177,10 @@
       "id": "2026020540",
       "date": "2026-12-15",
       "label": "Lightning @ Penguins",
-      "status": "FUT",
-      "start_time": "2026-12-16T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020540.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020540.HTM"
     },
     {
       "id": "2026020544",
@@ -187,15 +193,19 @@
       "id": "2026020536",
       "date": "2026-12-15",
       "label": "Panthers @ Bruins",
-      "status": "FUT",
-      "start_time": "2026-12-16T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020536.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020536.HTM"
     },
     {
       "id": "2026020539",
       "date": "2026-12-15",
       "label": "Rangers @ Devils",
-      "status": "FUT",
-      "start_time": "2026-12-16T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020539.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020539.HTM"
     },
     {
       "id": "2026020549",
