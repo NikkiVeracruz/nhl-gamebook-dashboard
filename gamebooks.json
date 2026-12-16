@@ -5,7 +5,7 @@
     "2026-12-15",
     "2026-12-16"
   ],
-  "updated_at": "2026-12-16T00:10:19.402974+00:00",
+  "updated_at": "2026-12-16T01:22:50.152901+00:00",
   "games": [
     {
       "id": "2026020535",
@@ -156,22 +156,28 @@
       "id": "2026020542",
       "date": "2026-12-15",
       "label": "Jets @ Blues",
-      "status": "FUT",
-      "start_time": "2026-12-16T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020542.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020542.HTM"
     },
     {
       "id": "2026020538",
       "date": "2026-12-15",
       "label": "Kings @ Red Wings",
-      "status": "PRE",
-      "start_time": "2026-12-16T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020538.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020538.HTM"
     },
     {
       "id": "2026020543",
       "date": "2026-12-15",
       "label": "Kraken @ Predators",
-      "status": "FUT",
-      "start_time": "2026-12-16T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020543.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020543.HTM"
     },
     {
       "id": "2026020540",
@@ -186,8 +192,10 @@
       "id": "2026020544",
       "date": "2026-12-15",
       "label": "Maple Leafs @ Wild",
-      "status": "FUT",
-      "start_time": "2026-12-16T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-16T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020544.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020544.HTM"
     },
     {
       "id": "2026020536",
