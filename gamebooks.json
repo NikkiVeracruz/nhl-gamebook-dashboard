@@ -1,125 +1,12 @@
 {
-  "window_label": "Dec 14, 2026 – Dec 16, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 15, 2026 – Dec 17, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
-  "updated_at": "2026-12-16T06:23:23.856759+00:00",
+  "updated_at": "2026-12-16T08:25:55.314446+00:00",
   "games": [
-    {
-      "id": "2026020535",
-      "date": "2026-12-14",
-      "label": "Canucks @ Sharks",
-      "status": "OFF",
-      "start_time": "2026-12-15T03:00:00Z",
-      "away_score": 2,
-      "home_score": 5,
-      "period_scores": {
-        "away": [
-          1,
-          0,
-          1
-        ],
-        "home": [
-          2,
-          1,
-          2
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020535.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020535.HTM"
-    },
-    {
-      "id": "2026020534",
-      "date": "2026-12-14",
-      "label": "Mammoth @ Avalanche",
-      "status": "OFF",
-      "start_time": "2026-12-15T02:00:00Z",
-      "away_score": 3,
-      "home_score": 2,
-      "period_scores": {
-        "away": [
-          1,
-          1,
-          0,
-          1
-        ],
-        "home": [
-          0,
-          1,
-          1,
-          0
-        ]
-      },
-      "finish_type": "OT",
-      "final_period": 4,
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020534.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020534.HTM"
-    },
-    {
-      "id": "2026020533",
-      "date": "2026-12-14",
-      "label": "Oilers @ Canadiens",
-      "status": "OFF",
-      "start_time": "2026-12-15T00:30:00Z",
-      "away_score": 1,
-      "home_score": 4,
-      "period_scores": {
-        "away": [
-          1,
-          0,
-          0
-        ],
-        "home": [
-          3,
-          1,
-          0
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020533.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020533.HTM"
-    },
-    {
-      "id": "2026020532",
-      "date": "2026-12-14",
-      "label": "Panthers @ Flyers",
-      "status": "OFF",
-      "start_time": "2026-12-15T00:00:00Z",
-      "away_score": 3,
-      "home_score": 4,
-      "finish_type": "SO",
-      "final_period": 5,
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020532.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020532.HTM"
-    },
-    {
-      "id": "2026020531",
-      "date": "2026-12-14",
-      "label": "Sabres @ Senators",
-      "status": "OFF",
-      "start_time": "2026-12-14T19:00:00Z",
-      "away_score": 4,
-      "home_score": 3,
-      "period_scores": {
-        "away": [
-          0,
-          2,
-          1,
-          1
-        ],
-        "home": [
-          2,
-          1,
-          0,
-          0
-        ]
-      },
-      "finish_type": "OT",
-      "final_period": 4,
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020531.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020531.HTM"
-    },
     {
       "id": "2026020546",
       "date": "2026-12-15",
@@ -406,6 +293,62 @@
       "label": "Sharks @ Golden Knights",
       "status": "FUT",
       "start_time": "2026-12-17T03:00:00Z"
+    },
+    {
+      "id": "2026020551",
+      "date": "2026-12-17",
+      "label": "Blues @ Bruins",
+      "status": "FUT",
+      "start_time": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "2026020552",
+      "date": "2026-12-17",
+      "label": "Flames @ Lightning",
+      "status": "FUT",
+      "start_time": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "2026020558",
+      "date": "2026-12-17",
+      "label": "Hurricanes @ Mammoth",
+      "status": "FUT",
+      "start_time": "2026-12-18T02:00:00Z"
+    },
+    {
+      "id": "2026020554",
+      "date": "2026-12-17",
+      "label": "Kings @ Penguins",
+      "status": "FUT",
+      "start_time": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "2026020556",
+      "date": "2026-12-17",
+      "label": "Kraken @ Blue Jackets",
+      "status": "FUT",
+      "start_time": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "2026020553",
+      "date": "2026-12-17",
+      "label": "Maple Leafs @ Devils",
+      "status": "FUT",
+      "start_time": "2026-12-18T00:30:00Z"
+    },
+    {
+      "id": "2026020555",
+      "date": "2026-12-17",
+      "label": "Red Wings @ Capitals",
+      "status": "FUT",
+      "start_time": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "2026020557",
+      "date": "2026-12-17",
+      "label": "Stars @ Oilers",
+      "status": "FUT",
+      "start_time": "2026-12-18T01:00:00Z"
     }
   ]
 }
