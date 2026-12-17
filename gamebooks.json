@@ -5,7 +5,7 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "updated_at": "2026-12-17T08:33:49.302560+00:00",
+  "updated_at": "2026-12-17T23:41:01.073976+00:00",
   "games": [
     {
       "id": "2026020549",
@@ -93,14 +93,14 @@
       "id": "2026020551",
       "date": "2026-12-17",
       "label": "Blues @ Bruins",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-18T00:00:00Z"
     },
     {
       "id": "2026020552",
       "date": "2026-12-17",
       "label": "Flames @ Lightning",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-18T00:00:00Z"
     },
     {
@@ -114,14 +114,14 @@
       "id": "2026020554",
       "date": "2026-12-17",
       "label": "Kings @ Penguins",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-18T00:00:00Z"
     },
     {
       "id": "2026020556",
       "date": "2026-12-17",
       "label": "Kraken @ Blue Jackets",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-18T00:00:00Z"
     },
     {
@@ -135,7 +135,7 @@
       "id": "2026020555",
       "date": "2026-12-17",
       "label": "Red Wings @ Capitals",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-18T00:00:00Z"
     },
     {
