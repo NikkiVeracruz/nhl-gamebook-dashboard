@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-16T06:23:23.925911+00:00",
+  "updated_at": "2026-12-17T03:54:25.977663+00:00",
   "games": [
+    {
+      "id": "2026020547",
+      "date": "2026-12-16",
+      "label": "Rangers @ Flyers",
+      "status": "OFF",
+      "start_time": "2026-12-17T00:30:00Z",
+      "away_score": 2,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          2
+        ],
+        "home": [
+          2,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020547.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020547.HTM"
+    },
     {
       "id": "2026020539",
       "date": "2026-12-15",
