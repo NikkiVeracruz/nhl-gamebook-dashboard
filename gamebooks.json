@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T05:19:17.407979+00:00",
+  "updated_at": "2026-12-17T05:59:12.434888+00:00",
   "games": [
     {
       "id": "2026020546",
@@ -293,7 +293,7 @@
       "id": "2026020548",
       "date": "2026-12-16",
       "label": "Islanders @ Avalanche",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-17T02:00:00Z",
       "away_score": 3,
       "home_score": 5,
@@ -339,8 +339,12 @@
       "id": "2026020550",
       "date": "2026-12-16",
       "label": "Sharks @ Golden Knights",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-17T03:00:00Z",
+      "away_score": 4,
+      "home_score": 3,
+      "finish_type": "SO",
+      "final_period": 5,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020550.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020550.HTM"
     },
