@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T01:45:32.239832+00:00",
+  "updated_at": "2026-12-17T02:28:50.633117+00:00",
   "games": [
     {
       "id": "2026020546",
@@ -270,15 +270,19 @@
       "id": "2026020549",
       "date": "2026-12-16",
       "label": "Canucks @ Ducks",
-      "status": "PRE",
-      "start_time": "2026-12-17T02:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-17T02:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020549.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020549.HTM"
     },
     {
       "id": "2026020548",
       "date": "2026-12-16",
       "label": "Islanders @ Avalanche",
-      "status": "PRE",
-      "start_time": "2026-12-17T02:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-17T02:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020548.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020548.HTM"
     },
     {
       "id": "2026020547",
