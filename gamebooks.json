@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T00:55:45.737932+00:00",
+  "updated_at": "2026-12-17T01:45:32.239832+00:00",
   "games": [
     {
       "id": "2026020546",
@@ -270,14 +270,14 @@
       "id": "2026020549",
       "date": "2026-12-16",
       "label": "Canucks @ Ducks",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-17T02:00:00Z"
     },
     {
       "id": "2026020548",
       "date": "2026-12-16",
       "label": "Islanders @ Avalanche",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-17T02:00:00Z"
     },
     {
