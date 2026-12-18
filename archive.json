@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T04:05:24.603964+00:00",
+  "updated_at": "2026-12-18T04:50:49.913515+00:00",
   "games": [
     {
       "id": "2026020557",
       "date": "2026-12-17",
       "label": "Stars @ Oilers",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-18T01:00:00Z",
       "away_score": 1,
       "home_score": 5,
@@ -123,6 +123,29 @@
       "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020554.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020554.HTM"
+    },
+    {
+      "id": "2026020558",
+      "date": "2026-12-17",
+      "label": "Hurricanes @ Mammoth",
+      "status": "FINAL",
+      "start_time": "2026-12-18T02:00:00Z",
+      "away_score": 0,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          0
+        ],
+        "home": [
+          0,
+          1,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020558.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020558.HTM"
     },
     {
       "id": "2026020552",
