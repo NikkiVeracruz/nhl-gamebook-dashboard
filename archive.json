@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-18T05:27:40.486156+00:00",
+  "updated_at": "2026-12-18T21:21:50.956103+00:00",
   "games": [
+    {
+      "id": "2026020560",
+      "date": "2026-12-18",
+      "label": "Blackhawks @ Senators",
+      "status": "FINAL",
+      "start_time": "2026-12-18T18:00:00Z",
+      "neutral_site": true,
+      "venue_name": "PSD Bank Dome",
+      "away_score": 5,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          4
+        ],
+        "home": [
+          0,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020560.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020560.HTM"
+    },
     {
       "id": "2026020557",
       "date": "2026-12-17",
