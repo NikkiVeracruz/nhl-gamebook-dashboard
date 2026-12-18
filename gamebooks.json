@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-18T18:57:01.833931+00:00",
+  "updated_at": "2026-12-18T20:53:06.572618+00:00",
   "games": [
     {
       "id": "2026020551",
@@ -207,7 +207,7 @@
       "id": "2026020560",
       "date": "2026-12-18",
       "label": "Blackhawks @ Senators",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-18T18:00:00Z",
       "neutral_site": true,
       "venue_name": "PSD Bank Dome",
