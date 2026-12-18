@@ -5,7 +5,7 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "updated_at": "2026-12-18T01:00:20.511751+00:00",
+  "updated_at": "2026-12-18T01:51:21.988956+00:00",
   "games": [
     {
       "id": "2026020549",
@@ -111,7 +111,7 @@
       "id": "2026020558",
       "date": "2026-12-17",
       "label": "Hurricanes @ Mammoth",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-18T02:00:00Z"
     },
     {
@@ -154,8 +154,10 @@
       "id": "2026020557",
       "date": "2026-12-17",
       "label": "Stars @ Oilers",
-      "status": "PRE",
-      "start_time": "2026-12-18T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-18T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020557.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020557.HTM"
     },
     {
       "id": "2026020560",
