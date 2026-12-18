@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-18T21:55:40.595709+00:00",
+  "updated_at": "2026-12-18T23:52:23.677197+00:00",
   "games": [
     {
       "id": "2026020551",
@@ -260,21 +260,21 @@
       "id": "2026020563",
       "date": "2026-12-18",
       "label": "Kraken @ Penguins",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-19T00:00:00Z"
     },
     {
       "id": "2026020561",
       "date": "2026-12-18",
       "label": "Predators @ Rangers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-19T00:00:00Z"
     },
     {
       "id": "2026020562",
       "date": "2026-12-18",
       "label": "Red Wings @ Flyers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-19T00:00:00Z"
     },
     {
