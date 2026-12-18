@@ -5,7 +5,7 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "updated_at": "2026-12-17T23:41:01.073976+00:00",
+  "updated_at": "2026-12-18T00:08:55.140221+00:00",
   "games": [
     {
       "id": "2026020549",
@@ -93,15 +93,19 @@
       "id": "2026020551",
       "date": "2026-12-17",
       "label": "Blues @ Bruins",
-      "status": "PRE",
-      "start_time": "2026-12-18T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-18T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020551.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020551.HTM"
     },
     {
       "id": "2026020552",
       "date": "2026-12-17",
       "label": "Flames @ Lightning",
-      "status": "PRE",
-      "start_time": "2026-12-18T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-18T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020552.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020552.HTM"
     },
     {
       "id": "2026020558",
@@ -114,29 +118,35 @@
       "id": "2026020554",
       "date": "2026-12-17",
       "label": "Kings @ Penguins",
-      "status": "PRE",
-      "start_time": "2026-12-18T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-18T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020554.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020554.HTM"
     },
     {
       "id": "2026020556",
       "date": "2026-12-17",
       "label": "Kraken @ Blue Jackets",
-      "status": "PRE",
-      "start_time": "2026-12-18T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-18T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020556.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020556.HTM"
     },
     {
       "id": "2026020553",
       "date": "2026-12-17",
       "label": "Maple Leafs @ Devils",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-18T00:30:00Z"
     },
     {
       "id": "2026020555",
       "date": "2026-12-17",
       "label": "Red Wings @ Capitals",
-      "status": "PRE",
-      "start_time": "2026-12-18T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-18T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020555.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020555.HTM"
     },
     {
       "id": "2026020557",
