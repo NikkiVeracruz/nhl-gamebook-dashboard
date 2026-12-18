@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-18T03:17:19.099291+00:00",
+  "updated_at": "2026-12-18T04:05:24.603964+00:00",
   "games": [
+    {
+      "id": "2026020557",
+      "date": "2026-12-17",
+      "label": "Stars @ Oilers",
+      "status": "FINAL",
+      "start_time": "2026-12-18T01:00:00Z",
+      "away_score": 1,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          1
+        ],
+        "home": [
+          2,
+          1,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020557.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020557.HTM"
+    },
     {
       "id": "2026020555",
       "date": "2026-12-17",
@@ -28,7 +51,7 @@
       "id": "2026020553",
       "date": "2026-12-17",
       "label": "Maple Leafs @ Devils",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-18T00:30:00Z",
       "away_score": 1,
       "home_score": 2,
@@ -51,7 +74,7 @@
       "id": "2026020556",
       "date": "2026-12-17",
       "label": "Kraken @ Blue Jackets",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-18T00:00:00Z",
       "away_score": 3,
       "home_score": 4,
@@ -78,7 +101,7 @@
       "id": "2026020554",
       "date": "2026-12-17",
       "label": "Kings @ Penguins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-18T00:00:00Z",
       "away_score": 3,
       "home_score": 2,
@@ -105,7 +128,7 @@
       "id": "2026020552",
       "date": "2026-12-17",
       "label": "Flames @ Lightning",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-18T00:00:00Z",
       "away_score": 3,
       "home_score": 4,
@@ -132,7 +155,7 @@
       "id": "2026020551",
       "date": "2026-12-17",
       "label": "Blues @ Bruins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-18T00:00:00Z",
       "away_score": 5,
       "home_score": 3,
