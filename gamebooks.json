@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-19T23:10:24.459259+00:00",
+  "updated_at": "2026-12-19T23:37:11.373908+00:00",
   "games": [
     {
       "id": "2026020560",
@@ -213,7 +213,7 @@
       "id": "2026020571",
       "date": "2026-12-19",
       "label": "Blues @ Capitals",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-20T00:00:00Z"
     },
     {
@@ -243,7 +243,7 @@
       "id": "2026020573",
       "date": "2026-12-19",
       "label": "Canadiens @ Wild",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-20T00:00:00Z"
     },
     {
@@ -273,22 +273,40 @@
       "id": "2026020572",
       "date": "2026-12-19",
       "label": "Kings @ Blue Jackets",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-20T00:00:00Z"
     },
     {
       "id": "2026020570",
       "date": "2026-12-19",
       "label": "Lightning @ Maple Leafs",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-20T00:00:00Z"
     },
     {
       "id": "2026020569",
       "date": "2026-12-19",
       "label": "Mammoth @ Oilers",
-      "status": "CRIT",
+      "status": "FINAL",
       "start_time": "2026-12-19T20:30:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "home": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020569.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020569.HTM"
     },
@@ -303,7 +321,7 @@
       "id": "2026020574",
       "date": "2026-12-19",
       "label": "Stars @ Jets",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-20T00:00:00Z"
     },
     {
