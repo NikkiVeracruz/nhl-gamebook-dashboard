@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-19T04:43:55.641134+00:00",
+  "updated_at": "2026-12-19T05:17:21.946116+00:00",
   "games": [
     {
       "id": "2026020551",
@@ -282,8 +282,26 @@
       "id": "2026020565",
       "date": "2026-12-18",
       "label": "Hurricanes @ Avalanche",
-      "status": "CRIT",
+      "status": "FINAL",
       "start_time": "2026-12-19T02:00:00Z",
+      "away_score": 4,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "home": [
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020565.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020565.HTM"
     },
