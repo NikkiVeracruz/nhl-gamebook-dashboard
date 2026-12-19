@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-19T00:21:38.917628+00:00",
+  "updated_at": "2026-12-19T01:26:10.732579+00:00",
   "games": [
     {
       "id": "2026020551",
@@ -232,15 +232,19 @@
       "id": "2026020559",
       "date": "2026-12-18",
       "label": "Canadiens @ Sabres",
-      "status": "PRE",
-      "start_time": "2026-12-19T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-19T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020559.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020559.HTM"
     },
     {
       "id": "2026020564",
       "date": "2026-12-18",
       "label": "Ducks @ Wild",
-      "status": "FUT",
-      "start_time": "2026-12-19T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-19T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020564.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020564.HTM"
     },
     {
       "id": "2026020565",
