@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-19T05:53:24.288119+00:00",
+  "updated_at": "2026-12-19T06:24:25.920655+00:00",
   "games": [
     {
       "id": "2026020551",
@@ -309,7 +309,7 @@
       "id": "2026020566",
       "date": "2026-12-18",
       "label": "Islanders @ Golden Knights",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-19T03:00:00Z",
       "away_score": 3,
       "home_score": 2,
