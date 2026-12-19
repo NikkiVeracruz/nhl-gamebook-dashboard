@@ -1,6 +1,79 @@
 {
-  "updated_at": "2026-12-18T21:55:40.657332+00:00",
+  "updated_at": "2026-12-19T02:50:29.967689+00:00",
   "games": [
+    {
+      "id": "2026020562",
+      "date": "2026-12-18",
+      "label": "Red Wings @ Flyers",
+      "status": "FINAL",
+      "start_time": "2026-12-19T00:00:00Z",
+      "away_score": 2,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0
+        ],
+        "home": [
+          1,
+          2,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020562.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020562.HTM"
+    },
+    {
+      "id": "2026020561",
+      "date": "2026-12-18",
+      "label": "Predators @ Rangers",
+      "status": "FINAL",
+      "start_time": "2026-12-19T00:00:00Z",
+      "away_score": 5,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          0,
+          2,
+          3
+        ],
+        "home": [
+          0,
+          1,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020561.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020561.HTM"
+    },
+    {
+      "id": "2026020563",
+      "date": "2026-12-18",
+      "label": "Kraken @ Penguins",
+      "status": "FINAL",
+      "start_time": "2026-12-19T00:00:00Z",
+      "away_score": 4,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "home": [
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020563.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020563.HTM"
+    },
     {
       "id": "2026020560",
       "date": "2026-12-18",
