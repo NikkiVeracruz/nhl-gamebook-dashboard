@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-19T20:17:10.421336+00:00",
+  "updated_at": "2026-12-19T20:51:50.659303+00:00",
   "games": [
+    {
+      "id": "2026020568",
+      "date": "2026-12-19",
+      "label": "Flames @ Panthers",
+      "status": "FINAL",
+      "start_time": "2026-12-19T18:00:00Z",
+      "away_score": 1,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          0
+        ],
+        "home": [
+          3,
+          1,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020568.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020568.HTM"
+    },
     {
       "id": "2026020567",
       "date": "2026-12-19",
