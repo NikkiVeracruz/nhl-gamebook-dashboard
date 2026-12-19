@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-19T19:53:34.576311+00:00",
+  "updated_at": "2026-12-19T20:17:10.221690+00:00",
   "games": [
     {
       "id": "2026020560",
@@ -220,7 +220,7 @@
       "id": "2026020567",
       "date": "2026-12-19",
       "label": "Bruins @ Devils",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-19T17:00:00Z",
       "away_score": 2,
       "home_score": 5,
@@ -273,7 +273,7 @@
       "id": "2026020569",
       "date": "2026-12-19",
       "label": "Mammoth @ Oilers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-19T20:30:00Z"
     },
     {

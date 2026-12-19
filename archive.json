@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19T19:53:34.647397+00:00",
+  "updated_at": "2026-12-19T20:17:10.421336+00:00",
   "games": [
     {
       "id": "2026020567",
       "date": "2026-12-19",
       "label": "Bruins @ Devils",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-19T17:00:00Z",
       "away_score": 2,
       "home_score": 5,
