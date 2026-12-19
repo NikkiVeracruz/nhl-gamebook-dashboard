@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-19T16:50:10.309164+00:00",
+  "updated_at": "2026-12-19T17:15:39.449847+00:00",
   "games": [
     {
       "id": "2026020560",
@@ -220,8 +220,10 @@
       "id": "2026020567",
       "date": "2026-12-19",
       "label": "Bruins @ Devils",
-      "status": "PRE",
-      "start_time": "2026-12-19T17:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-19T17:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020567.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020567.HTM"
     },
     {
       "id": "2026020573",
