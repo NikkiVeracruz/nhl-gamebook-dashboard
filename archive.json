@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:17:22.000866+00:00",
+  "updated_at": "2026-12-19T05:53:24.340804+00:00",
   "games": [
     {
       "id": "2026020562",
@@ -75,10 +75,37 @@
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020563.HTM"
     },
     {
+      "id": "2026020566",
+      "date": "2026-12-18",
+      "label": "Islanders @ Golden Knights",
+      "status": "FINAL",
+      "start_time": "2026-12-19T03:00:00Z",
+      "away_score": 3,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "home": [
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020566.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020566.HTM"
+    },
+    {
       "id": "2026020565",
       "date": "2026-12-18",
       "label": "Hurricanes @ Avalanche",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-19T02:00:00Z",
       "away_score": 4,
       "home_score": 3,
