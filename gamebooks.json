@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-19T17:44:42.200052+00:00",
+  "updated_at": "2026-12-19T18:10:20.155119+00:00",
   "games": [
     {
       "id": "2026020560",
@@ -236,8 +236,10 @@
       "id": "2026020568",
       "date": "2026-12-19",
       "label": "Flames @ Panthers",
-      "status": "PRE",
-      "start_time": "2026-12-19T18:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-19T18:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020568.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020568.HTM"
     },
     {
       "id": "2026020572",
