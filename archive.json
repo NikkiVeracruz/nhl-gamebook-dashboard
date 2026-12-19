@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:24:46.206778+00:00",
+  "updated_at": "2026-12-19T04:06:50.337108+00:00",
   "games": [
     {
       "id": "2026020562",
@@ -28,7 +28,7 @@
       "id": "2026020561",
       "date": "2026-12-18",
       "label": "Predators @ Rangers",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-19T00:00:00Z",
       "away_score": 5,
       "home_score": 1,
@@ -75,10 +75,33 @@
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020563.HTM"
     },
     {
+      "id": "2026020564",
+      "date": "2026-12-18",
+      "label": "Ducks @ Wild",
+      "status": "OFF",
+      "start_time": "2026-12-19T01:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          2,
+          0,
+          0
+        ],
+        "home": [
+          1,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020564.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020564.HTM"
+    },
+    {
       "id": "2026020559",
       "date": "2026-12-18",
       "label": "Canadiens @ Sabres",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-19T00:30:00Z",
       "away_score": 3,
       "home_score": 4,
