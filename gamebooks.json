@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-19T02:50:29.914861+00:00",
+  "updated_at": "2026-12-19T03:24:46.145045+00:00",
   "games": [
     {
       "id": "2026020551",
@@ -232,8 +232,26 @@
       "id": "2026020559",
       "date": "2026-12-18",
       "label": "Canadiens @ Sabres",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-19T00:30:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "home": [
+          0,
+          1,
+          2,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020559.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020559.HTM"
     },
@@ -259,14 +277,16 @@
       "id": "2026020566",
       "date": "2026-12-18",
       "label": "Islanders @ Golden Knights",
-      "status": "PRE",
-      "start_time": "2026-12-19T03:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-19T03:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020566.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020566.HTM"
     },
     {
       "id": "2026020563",
       "date": "2026-12-18",
       "label": "Kraken @ Penguins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-19T00:00:00Z",
       "away_score": 4,
       "home_score": 5,
@@ -316,7 +336,7 @@
       "id": "2026020562",
       "date": "2026-12-18",
       "label": "Red Wings @ Flyers",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-19T00:00:00Z",
       "away_score": 2,
       "home_score": 5,
