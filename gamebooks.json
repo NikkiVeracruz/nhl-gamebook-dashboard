@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-20T23:18:46.772256+00:00",
+  "updated_at": "2026-12-20T23:57:26.692118+00:00",
   "games": [
     {
       "id": "2026020571",
@@ -216,7 +216,7 @@
       "id": "2026020583",
       "date": "2026-12-20",
       "label": "Ducks @ Oilers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-21T00:00:00Z"
     },
     {
@@ -271,14 +271,14 @@
       "id": "2026020581",
       "date": "2026-12-20",
       "label": "Predators @ Devils",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-21T00:00:00Z"
     },
     {
       "id": "2026020582",
       "date": "2026-12-20",
       "label": "Rangers @ Islanders",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-21T00:00:00Z"
     },
     {
