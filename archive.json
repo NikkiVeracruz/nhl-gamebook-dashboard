@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T03:21:33.507725+00:00",
+  "updated_at": "2026-12-20T04:00:36.074889+00:00",
   "games": [
     {
       "id": "2026020574",
       "date": "2026-12-19",
       "label": "Stars @ Jets",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-20T00:00:00Z",
       "away_score": 2,
       "home_score": 4,
@@ -55,7 +55,7 @@
       "id": "2026020570",
       "date": "2026-12-19",
       "label": "Lightning @ Maple Leafs",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-20T00:00:00Z",
       "away_score": 5,
       "home_score": 1,
@@ -78,7 +78,7 @@
       "id": "2026020572",
       "date": "2026-12-19",
       "label": "Kings @ Blue Jackets",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-20T00:00:00Z",
       "away_score": 5,
       "home_score": 6,
