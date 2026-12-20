@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-19T23:58:48.351366+00:00",
+  "updated_at": "2026-12-20T02:46:45.943642+00:00",
   "games": [
+    {
+      "id": "2026020574",
+      "date": "2026-12-19",
+      "label": "Stars @ Jets",
+      "status": "FINAL",
+      "start_time": "2026-12-20T00:00:00Z",
+      "away_score": 2,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          1
+        ],
+        "home": [
+          1,
+          2,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020574.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020574.HTM"
+    },
     {
       "id": "2026020569",
       "date": "2026-12-19",
@@ -73,6 +96,29 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020567.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020567.HTM"
+    },
+    {
+      "id": "2026020571",
+      "date": "2026-12-19",
+      "label": "Blues @ Capitals",
+      "status": "FINAL",
+      "start_time": "2026-12-20T00:00:00Z",
+      "away_score": 5,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          4
+        ],
+        "home": [
+          0,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020571.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020571.HTM"
     },
     {
       "id": "2026020562",
