@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:48:51.240610+00:00",
+  "updated_at": "2026-12-20T06:20:53.725392+00:00",
   "games": [
     {
       "id": "2026020574",
@@ -28,7 +28,7 @@
       "id": "2026020575",
       "date": "2026-12-19",
       "label": "Sharks @ Canucks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-20T03:00:00Z",
       "away_score": 2,
       "home_score": 1,
