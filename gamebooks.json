@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-20T04:00:36.018128+00:00",
+  "updated_at": "2026-12-20T05:48:51.188625+00:00",
   "games": [
     {
       "id": "2026020560",
@@ -372,8 +372,22 @@
       "id": "2026020575",
       "date": "2026-12-19",
       "label": "Sharks @ Canucks",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-20T03:00:00Z",
+      "away_score": 2,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0
+        ],
+        "home": [
+          0,
+          1,
+          0
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020575.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020575.HTM"
     },
