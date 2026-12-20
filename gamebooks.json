@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-20T08:04:55.229817+00:00",
+  "updated_at": "2026-12-20T13:13:48.354022+00:00",
   "games": [
     {
       "id": "2026020571",
@@ -265,7 +265,7 @@
       "id": "2026020577",
       "date": "2026-12-20",
       "label": "Senators @ Blackhawks",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-20T13:00:00Z",
       "neutral_site": true,
       "venue_name": "PSD Bank Dome"
