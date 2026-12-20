@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-20T18:20:18.738122+00:00",
+  "updated_at": "2026-12-20T21:14:18.397719+00:00",
   "games": [
     {
       "id": "2026020571",
@@ -223,8 +223,22 @@
       "id": "2026020576",
       "date": "2026-12-20",
       "label": "Flyers @ Bruins",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-20T18:00:00Z",
+      "away_score": 4,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          2,
+          1,
+          1
+        ],
+        "home": [
+          1,
+          0,
+          0
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020576.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020576.HTM"
     },
