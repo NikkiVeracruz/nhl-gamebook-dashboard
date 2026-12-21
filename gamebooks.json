@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-20T23:57:26.692118+00:00",
+  "updated_at": "2026-12-21T01:03:47.319363+00:00",
   "games": [
     {
       "id": "2026020571",
@@ -216,8 +216,10 @@
       "id": "2026020583",
       "date": "2026-12-20",
       "label": "Ducks @ Oilers",
-      "status": "PRE",
-      "start_time": "2026-12-21T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-21T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020583.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020583.HTM"
     },
     {
       "id": "2026020576",
@@ -255,15 +257,29 @@
       "id": "2026020584",
       "date": "2026-12-20",
       "label": "Kraken @ Avalanche",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-21T01:00:00Z"
     },
     {
       "id": "2026020578",
       "date": "2026-12-20",
       "label": "Lightning @ Red Wings",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-20T22:00:00Z",
+      "away_score": 1,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          0
+        ],
+        "home": [
+          0,
+          2,
+          2
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020578.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020578.HTM"
     },
@@ -271,15 +287,19 @@
       "id": "2026020581",
       "date": "2026-12-20",
       "label": "Predators @ Devils",
-      "status": "PRE",
-      "start_time": "2026-12-21T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-21T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020581.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020581.HTM"
     },
     {
       "id": "2026020582",
       "date": "2026-12-20",
       "label": "Rangers @ Islanders",
-      "status": "PRE",
-      "start_time": "2026-12-21T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-21T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020582.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020582.HTM"
     },
     {
       "id": "2026020577",
@@ -310,8 +330,22 @@
       "id": "2026020580",
       "date": "2026-12-20",
       "label": "Stars @ Jets",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-20T22:00:00Z",
+      "away_score": 5,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          2,
+          1,
+          2
+        ],
+        "home": [
+          0,
+          1,
+          2
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020580.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020580.HTM"
     },
