@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-21T01:03:47.319363+00:00",
+  "updated_at": "2026-12-21T02:14:19.763518+00:00",
   "games": [
     {
       "id": "2026020571",
@@ -248,8 +248,22 @@
       "id": "2026020579",
       "date": "2026-12-20",
       "label": "Kings @ Sabres",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-20T23:00:00Z",
+      "away_score": 2,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          1
+        ],
+        "home": [
+          1,
+          1,
+          3
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020579.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020579.HTM"
     },
@@ -257,14 +271,16 @@
       "id": "2026020584",
       "date": "2026-12-20",
       "label": "Kraken @ Avalanche",
-      "status": "PRE",
-      "start_time": "2026-12-21T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-21T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020584.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020584.HTM"
     },
     {
       "id": "2026020578",
       "date": "2026-12-20",
       "label": "Lightning @ Red Wings",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-20T22:00:00Z",
       "away_score": 1,
       "home_score": 4,
@@ -330,7 +346,7 @@
       "id": "2026020580",
       "date": "2026-12-20",
       "label": "Stars @ Jets",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-20T22:00:00Z",
       "away_score": 5,
       "home_score": 3,
