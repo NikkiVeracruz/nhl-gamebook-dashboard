@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:14:19.821412+00:00",
+  "updated_at": "2026-12-21T03:04:00.263380+00:00",
   "games": [
     {
       "id": "2026020580",
@@ -50,6 +50,56 @@
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020577.HTM"
     },
     {
+      "id": "2026020582",
+      "date": "2026-12-20",
+      "label": "Rangers @ Islanders",
+      "status": "FINAL",
+      "start_time": "2026-12-21T00:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "home": [
+          0,
+          2,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020582.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020582.HTM"
+    },
+    {
+      "id": "2026020581",
+      "date": "2026-12-20",
+      "label": "Predators @ Devils",
+      "status": "FINAL",
+      "start_time": "2026-12-21T00:00:00Z",
+      "away_score": 3,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          2
+        ],
+        "home": [
+          1,
+          1,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020581.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020581.HTM"
+    },
+    {
       "id": "2026020578",
       "date": "2026-12-20",
       "label": "Lightning @ Red Wings",
@@ -76,7 +126,7 @@
       "id": "2026020579",
       "date": "2026-12-20",
       "label": "Kings @ Sabres",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-20T23:00:00Z",
       "away_score": 2,
       "home_score": 5,
@@ -117,6 +167,29 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020576.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020576.HTM"
+    },
+    {
+      "id": "2026020583",
+      "date": "2026-12-20",
+      "label": "Ducks @ Oilers",
+      "status": "FINAL",
+      "start_time": "2026-12-21T00:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          1
+        ],
+        "home": [
+          0,
+          1,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020583.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020583.HTM"
     },
     {
       "id": "2026020574",
