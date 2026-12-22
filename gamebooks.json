@@ -5,7 +5,7 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "updated_at": "2026-12-22T09:45:58.607818+00:00",
+  "updated_at": "2026-12-22T23:57:55.535577+00:00",
   "games": [
     {
       "id": "2026020587",
@@ -130,28 +130,28 @@
       "id": "2026020590",
       "date": "2026-12-22",
       "label": "Blues @ Lightning",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-23T00:00:00Z"
     },
     {
       "id": "2026020591",
       "date": "2026-12-22",
       "label": "Bruins @ Islanders",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-23T00:00:00Z"
     },
     {
       "id": "2026020594",
       "date": "2026-12-22",
       "label": "Canadiens @ Blue Jackets",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-23T00:00:00Z"
     },
     {
       "id": "2026020592",
       "date": "2026-12-22",
       "label": "Devils @ Rangers",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-23T00:00:00Z"
     },
     {
@@ -186,14 +186,14 @@
       "id": "2026020595",
       "date": "2026-12-22",
       "label": "Maple Leafs @ Red Wings",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-23T00:00:00Z"
     },
     {
       "id": "2026020593",
       "date": "2026-12-22",
       "label": "Sabres @ Penguins",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-23T00:00:00Z"
     },
     {
