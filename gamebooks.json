@@ -5,7 +5,7 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "updated_at": "2026-12-22T23:57:55.535577+00:00",
+  "updated_at": "2026-12-23T02:22:38.875338+00:00",
   "games": [
     {
       "id": "2026020587",
@@ -130,77 +130,95 @@
       "id": "2026020590",
       "date": "2026-12-22",
       "label": "Blues @ Lightning",
-      "status": "PRE",
-      "start_time": "2026-12-23T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-23T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020590.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020590.HTM"
     },
     {
       "id": "2026020591",
       "date": "2026-12-22",
       "label": "Bruins @ Islanders",
-      "status": "PRE",
-      "start_time": "2026-12-23T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-23T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020591.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020591.HTM"
     },
     {
       "id": "2026020594",
       "date": "2026-12-22",
       "label": "Canadiens @ Blue Jackets",
-      "status": "PRE",
-      "start_time": "2026-12-23T00:00:00Z"
+      "status": "CRIT",
+      "start_time": "2026-12-23T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020594.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020594.HTM"
     },
     {
       "id": "2026020592",
       "date": "2026-12-22",
       "label": "Devils @ Rangers",
-      "status": "PRE",
-      "start_time": "2026-12-23T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-23T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020592.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020592.HTM"
     },
     {
       "id": "2026020597",
       "date": "2026-12-22",
       "label": "Flames @ Stars",
-      "status": "FUT",
-      "start_time": "2026-12-23T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-23T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020597.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020597.HTM"
     },
     {
       "id": "2026020600",
       "date": "2026-12-22",
       "label": "Golden Knights @ Ducks",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-23T02:30:00Z"
     },
     {
       "id": "2026020596",
       "date": "2026-12-22",
       "label": "Jets @ Predators",
-      "status": "FUT",
-      "start_time": "2026-12-23T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-23T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020596.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020596.HTM"
     },
     {
       "id": "2026020598",
       "date": "2026-12-22",
       "label": "Kings @ Wild",
-      "status": "FUT",
-      "start_time": "2026-12-23T01:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-23T01:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020598.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020598.HTM"
     },
     {
       "id": "2026020595",
       "date": "2026-12-22",
       "label": "Maple Leafs @ Red Wings",
-      "status": "PRE",
-      "start_time": "2026-12-23T00:00:00Z"
+      "status": "CRIT",
+      "start_time": "2026-12-23T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020595.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020595.HTM"
     },
     {
       "id": "2026020593",
       "date": "2026-12-22",
       "label": "Sabres @ Penguins",
-      "status": "PRE",
-      "start_time": "2026-12-23T00:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-23T00:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020593.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020593.HTM"
     },
     {
       "id": "2026020599",
       "date": "2026-12-22",
       "label": "Sharks @ Kraken",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-23T02:40:00Z"
     }
   ]
