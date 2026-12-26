@@ -1,11 +1,11 @@
 {
-  "window_label": "Dec 24, 2026 – Dec 26, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 25, 2026 – Dec 27, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
-  "updated_at": "2026-12-25T15:35:33.115676+00:00",
+  "updated_at": "2026-12-26T14:47:16.538881+00:00",
   "games": [
     {
       "id": "2026020605",
@@ -83,6 +83,55 @@
       "label": "Red Wings @ Predators",
       "status": "FUT",
       "start_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "id": "2026020618",
+      "date": "2026-12-27",
+      "label": "Avalanche @ Ducks",
+      "status": "FUT",
+      "start_time": "2026-12-28T01:00:00Z"
+    },
+    {
+      "id": "2026020616",
+      "date": "2026-12-27",
+      "label": "Bruins @ Devils",
+      "status": "FUT",
+      "start_time": "2026-12-28T00:00:00Z"
+    },
+    {
+      "id": "2026020612",
+      "date": "2026-12-27",
+      "label": "Flyers @ Blackhawks",
+      "status": "FUT",
+      "start_time": "2026-12-27T20:00:00Z"
+    },
+    {
+      "id": "2026020613",
+      "date": "2026-12-27",
+      "label": "Oilers @ Blue Jackets",
+      "status": "FUT",
+      "start_time": "2026-12-27T23:00:00Z"
+    },
+    {
+      "id": "2026020614",
+      "date": "2026-12-27",
+      "label": "Rangers @ Blues",
+      "status": "FUT",
+      "start_time": "2026-12-27T22:00:00Z"
+    },
+    {
+      "id": "2026020617",
+      "date": "2026-12-27",
+      "label": "Senators @ Islanders",
+      "status": "FUT",
+      "start_time": "2026-12-28T00:00:00Z"
+    },
+    {
+      "id": "2026020615",
+      "date": "2026-12-27",
+      "label": "Stars @ Canadiens",
+      "status": "FUT",
+      "start_time": "2026-12-28T00:00:00Z"
     }
   ]
 }
