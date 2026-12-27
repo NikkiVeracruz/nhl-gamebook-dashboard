@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-27T20:00:35.931501+00:00",
+  "updated_at": "2026-12-27T21:56:38.550573+00:00",
   "games": [
     {
       "id": "2026020605",
@@ -272,8 +272,10 @@
       "id": "2026020612",
       "date": "2026-12-27",
       "label": "Flyers @ Blackhawks",
-      "status": "PRE",
-      "start_time": "2026-12-27T20:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-27T20:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020612.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020612.HTM"
     },
     {
       "id": "2026020613",
@@ -286,7 +288,7 @@
       "id": "2026020614",
       "date": "2026-12-27",
       "label": "Rangers @ Blues",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-27T22:00:00Z"
     },
     {
