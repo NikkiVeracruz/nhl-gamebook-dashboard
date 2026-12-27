@@ -5,7 +5,7 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "updated_at": "2026-12-26T14:47:16.538881+00:00",
+  "updated_at": "2026-12-27T00:01:51.975671+00:00",
   "games": [
     {
       "id": "2026020605",
@@ -25,7 +25,7 @@
       "id": "2026020603",
       "date": "2026-12-26",
       "label": "Devils @ Sabres",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-27T00:00:00Z"
     },
     {
@@ -39,22 +39,24 @@
       "id": "2026020602",
       "date": "2026-12-26",
       "label": "Islanders @ Bruins",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-27T00:00:00Z"
     },
     {
       "id": "2026020608",
       "date": "2026-12-26",
       "label": "Jets @ Wild",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-27T00:00:00Z"
     },
     {
       "id": "2026020601",
       "date": "2026-12-26",
       "label": "Lightning @ Panthers",
-      "status": "FUT",
-      "start_time": "2026-12-26T23:00:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-26T23:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020601.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020601.HTM"
     },
     {
       "id": "2026020610",
@@ -67,21 +69,21 @@
       "id": "2026020604",
       "date": "2026-12-26",
       "label": "Maple Leafs @ Canadiens",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-27T00:00:00Z"
     },
     {
       "id": "2026020606",
       "date": "2026-12-26",
       "label": "Penguins @ Hurricanes",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-27T00:00:00Z"
     },
     {
       "id": "2026020607",
       "date": "2026-12-26",
       "label": "Red Wings @ Predators",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-27T00:00:00Z"
     },
     {
