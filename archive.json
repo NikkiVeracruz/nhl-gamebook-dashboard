@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-27T07:43:59.193969+00:00",
+  "updated_at": "2026-12-28T00:12:31.964818+00:00",
   "games": [
+    {
+      "id": "2026020612",
+      "date": "2026-12-27",
+      "label": "Flyers @ Blackhawks",
+      "status": "OFF",
+      "start_time": "2026-12-27T20:00:00Z",
+      "away_score": 1,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          1
+        ],
+        "home": [
+          0,
+          0,
+          3
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020612.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020612.HTM"
+    },
     {
       "id": "2026020607",
       "date": "2026-12-26",
