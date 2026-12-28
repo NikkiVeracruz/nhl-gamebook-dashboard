@@ -5,7 +5,7 @@
     "2026-12-28",
     "2026-12-29"
   ],
-  "updated_at": "2026-12-28T19:29:32.294273+00:00",
+  "updated_at": "2026-12-28T22:07:32.237414+00:00",
   "games": [
     {
       "id": "2026020618",
@@ -180,8 +180,26 @@
       "id": "2026020619",
       "date": "2026-12-28",
       "label": "Golden Knights @ Wild",
-      "status": "LIVE",
+      "status": "FINAL",
       "start_time": "2026-12-28T19:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "home": [
+          1,
+          2,
+          0,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020619.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020619.HTM"
     },
