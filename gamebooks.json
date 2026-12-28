@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T01:40:18.180220+00:00",
+  "updated_at": "2026-12-28T04:53:01.433547+00:00",
   "games": [
     {
       "id": "2026020605",
@@ -258,8 +258,22 @@
       "id": "2026020618",
       "date": "2026-12-27",
       "label": "Avalanche @ Ducks",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-28T01:00:00Z",
+      "away_score": 3,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          0,
+          2,
+          1
+        ],
+        "home": [
+          1,
+          1,
+          2
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020618.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020618.HTM"
     },
@@ -267,8 +281,22 @@
       "id": "2026020616",
       "date": "2026-12-27",
       "label": "Bruins @ Devils",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-28T00:00:00Z",
+      "away_score": 4,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          1,
+          3,
+          0
+        ],
+        "home": [
+          1,
+          0,
+          0
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020616.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020616.HTM"
     },
@@ -299,7 +327,7 @@
       "id": "2026020613",
       "date": "2026-12-27",
       "label": "Oilers @ Blue Jackets",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-27T23:00:00Z",
       "away_score": 4,
       "home_score": 3,
@@ -349,8 +377,22 @@
       "id": "2026020617",
       "date": "2026-12-27",
       "label": "Senators @ Islanders",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-28T00:00:00Z",
+      "away_score": 1,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          0
+        ],
+        "home": [
+          0,
+          2,
+          0
+        ]
+      },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020617.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020617.HTM"
     },
@@ -358,8 +400,26 @@
       "id": "2026020615",
       "date": "2026-12-27",
       "label": "Stars @ Canadiens",
-      "status": "LIVE",
+      "status": "OFF",
       "start_time": "2026-12-28T00:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "home": [
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020615.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020615.HTM"
     },
