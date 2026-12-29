@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:39:31.980614+00:00",
+  "updated_at": "2026-12-29T05:48:08.809097+00:00",
   "games": [
     {
       "id": "2026020624",
@@ -124,7 +124,7 @@
       "id": "2026020625",
       "date": "2026-12-28",
       "label": "Kings @ Canucks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-29T02:30:00Z",
       "away_score": 3,
       "home_score": 2,
