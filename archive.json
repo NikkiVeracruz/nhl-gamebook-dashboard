@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-29T02:04:19.796962+00:00",
+  "updated_at": "2026-12-29T03:12:03.766667+00:00",
   "games": [
+    {
+      "id": "2026020624",
+      "date": "2026-12-28",
+      "label": "Sharks @ Jets",
+      "status": "FINAL",
+      "start_time": "2026-12-29T00:00:00Z",
+      "away_score": 5,
+      "home_score": 0,
+      "period_scores": {
+        "away": [
+          3,
+          2,
+          0
+        ],
+        "home": [
+          0,
+          0,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020624.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020624.HTM"
+    },
+    {
+      "id": "2026020620",
+      "date": "2026-12-28",
+      "label": "Red Wings @ Sabres",
+      "status": "OFF",
+      "start_time": "2026-12-29T00:00:00Z",
+      "away_score": 6,
+      "home_score": 2,
+      "period_scores": {
+        "away": [
+          0,
+          3,
+          3
+        ],
+        "home": [
+          0,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020620.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020620.HTM"
+    },
+    {
+      "id": "2026020621",
+      "date": "2026-12-28",
+      "label": "Predators @ Panthers",
+      "status": "FINAL",
+      "start_time": "2026-12-29T00:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "home": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "finish_type": "OT",
+      "final_period": 4,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020621.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020621.HTM"
+    },
+    {
+      "id": "2026020622",
+      "date": "2026-12-28",
+      "label": "Oilers @ Capitals",
+      "status": "FINAL",
+      "start_time": "2026-12-29T00:00:00Z",
+      "away_score": 2,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          2,
+          0,
+          0
+        ],
+        "home": [
+          2,
+          0,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020622.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020622.HTM"
+    },
+    {
+      "id": "2026020623",
+      "date": "2026-12-28",
+      "label": "Lightning @ Hurricanes",
+      "status": "FINAL",
+      "start_time": "2026-12-29T00:00:00Z",
+      "away_score": 2,
+      "home_score": 6,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          1
+        ],
+        "home": [
+          2,
+          3,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020623.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020623.HTM"
+    },
     {
       "id": "2026020619",
       "date": "2026-12-28",
