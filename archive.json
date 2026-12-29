@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T22:07:32.301622+00:00",
+  "updated_at": "2026-12-29T02:04:19.796962+00:00",
   "games": [
     {
       "id": "2026020619",
       "date": "2026-12-28",
       "label": "Golden Knights @ Wild",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-28T19:00:00Z",
       "away_score": 3,
       "home_score": 4,
