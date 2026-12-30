@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-29T05:48:08.809097+00:00",
+  "updated_at": "2026-12-30T03:06:57.565943+00:00",
   "games": [
+    {
+      "id": "2026020627",
+      "date": "2026-12-29",
+      "label": "Stars @ Senators",
+      "status": "FINAL",
+      "start_time": "2026-12-30T00:00:00Z",
+      "away_score": 2,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          1,
+          0,
+          1
+        ],
+        "home": [
+          4,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020627.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020627.HTM"
+    },
+    {
+      "id": "2026020629",
+      "date": "2026-12-29",
+      "label": "Red Wings @ Rangers",
+      "status": "FINAL",
+      "start_time": "2026-12-30T00:00:00Z",
+      "away_score": 4,
+      "home_score": 5,
+      "period_scores": {
+        "away": [
+          1,
+          2,
+          1
+        ],
+        "home": [
+          3,
+          2,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020629.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020629.HTM"
+    },
+    {
+      "id": "2026020628",
+      "date": "2026-12-29",
+      "label": "Predators @ Lightning",
+      "status": "FINAL",
+      "start_time": "2026-12-30T00:00:00Z",
+      "away_score": 5,
+      "home_score": 4,
+      "finish_type": "SO",
+      "final_period": 5,
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020628.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020628.HTM"
+    },
+    {
+      "id": "2026020630",
+      "date": "2026-12-29",
+      "label": "Hurricanes @ Penguins",
+      "status": "FINAL",
+      "start_time": "2026-12-30T00:00:00Z",
+      "away_score": 7,
+      "home_score": 4,
+      "period_scores": {
+        "away": [
+          4,
+          0,
+          3
+        ],
+        "home": [
+          2,
+          2,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020630.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020630.HTM"
+    },
+    {
+      "id": "2026020626",
+      "date": "2026-12-29",
+      "label": "Blue Jackets @ Canadiens",
+      "status": "FINAL",
+      "start_time": "2026-12-30T00:00:00Z",
+      "away_score": 4,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          2,
+          1,
+          1
+        ],
+        "home": [
+          0,
+          1,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020626.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020626.HTM"
+    },
     {
       "id": "2026020624",
       "date": "2026-12-28",
