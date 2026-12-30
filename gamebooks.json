@@ -1,181 +1,12 @@
 {
-  "window_label": "Dec 28, 2026 – Dec 30, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 29, 2026 – Dec 31, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
-  "updated_at": "2026-12-30T05:39:38.309836+00:00",
+  "updated_at": "2026-12-30T10:35:35.958844+00:00",
   "games": [
-    {
-      "id": "2026020619",
-      "date": "2026-12-28",
-      "label": "Golden Knights @ Wild",
-      "status": "OFF",
-      "start_time": "2026-12-28T19:00:00Z",
-      "away_score": 3,
-      "home_score": 4,
-      "period_scores": {
-        "away": [
-          0,
-          1,
-          2,
-          0
-        ],
-        "home": [
-          1,
-          2,
-          0,
-          1
-        ]
-      },
-      "finish_type": "OT",
-      "final_period": 4,
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020619.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020619.HTM"
-    },
-    {
-      "id": "2026020625",
-      "date": "2026-12-28",
-      "label": "Kings @ Canucks",
-      "status": "OFF",
-      "start_time": "2026-12-29T02:30:00Z",
-      "away_score": 3,
-      "home_score": 2,
-      "period_scores": {
-        "away": [
-          1,
-          0,
-          2
-        ],
-        "home": [
-          2,
-          0,
-          0
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020625.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020625.HTM"
-    },
-    {
-      "id": "2026020623",
-      "date": "2026-12-28",
-      "label": "Lightning @ Hurricanes",
-      "status": "OFF",
-      "start_time": "2026-12-29T00:00:00Z",
-      "away_score": 2,
-      "home_score": 6,
-      "period_scores": {
-        "away": [
-          0,
-          1,
-          1
-        ],
-        "home": [
-          2,
-          3,
-          1
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020623.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020623.HTM"
-    },
-    {
-      "id": "2026020622",
-      "date": "2026-12-28",
-      "label": "Oilers @ Capitals",
-      "status": "OFF",
-      "start_time": "2026-12-29T00:00:00Z",
-      "away_score": 2,
-      "home_score": 4,
-      "period_scores": {
-        "away": [
-          2,
-          0,
-          0
-        ],
-        "home": [
-          2,
-          0,
-          2
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020622.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020622.HTM"
-    },
-    {
-      "id": "2026020621",
-      "date": "2026-12-28",
-      "label": "Predators @ Panthers",
-      "status": "OFF",
-      "start_time": "2026-12-29T00:00:00Z",
-      "away_score": 2,
-      "home_score": 3,
-      "period_scores": {
-        "away": [
-          0,
-          1,
-          1,
-          0
-        ],
-        "home": [
-          0,
-          1,
-          1,
-          1
-        ]
-      },
-      "finish_type": "OT",
-      "final_period": 4,
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020621.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020621.HTM"
-    },
-    {
-      "id": "2026020620",
-      "date": "2026-12-28",
-      "label": "Red Wings @ Sabres",
-      "status": "OFF",
-      "start_time": "2026-12-29T00:00:00Z",
-      "away_score": 6,
-      "home_score": 2,
-      "period_scores": {
-        "away": [
-          0,
-          3,
-          3
-        ],
-        "home": [
-          0,
-          1,
-          1
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020620.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020620.HTM"
-    },
-    {
-      "id": "2026020624",
-      "date": "2026-12-28",
-      "label": "Sharks @ Jets",
-      "status": "OFF",
-      "start_time": "2026-12-29T00:00:00Z",
-      "away_score": 5,
-      "home_score": 0,
-      "period_scores": {
-        "away": [
-          3,
-          2,
-          0
-        ],
-        "home": [
-          0,
-          0,
-          0
-        ]
-      },
-      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020624.HTM",
-      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020624.HTM"
-    },
     {
       "id": "2026020626",
       "date": "2026-12-29",
@@ -249,7 +80,7 @@
       "id": "2026020635",
       "date": "2026-12-29",
       "label": "Flyers @ Kraken",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-30T02:40:00Z",
       "away_score": 1,
       "home_score": 3,
@@ -318,7 +149,7 @@
       "id": "2026020636",
       "date": "2026-12-29",
       "label": "Maple Leafs @ Ducks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-30T03:00:00Z",
       "away_score": 5,
       "home_score": 2,
@@ -453,6 +284,64 @@
       "label": "Sabres @ Panthers",
       "status": "FUT",
       "start_time": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "2026020647",
+      "date": "2026-12-31",
+      "label": "Avalanche @ Mammoth",
+      "status": "FUT",
+      "start_time": "2026-12-31T23:00:00Z",
+      "neutral_site": true,
+      "venue_name": "Rice-Eccles Stadium"
+    },
+    {
+      "id": "2026020646",
+      "date": "2026-12-31",
+      "label": "Blues @ Golden Knights",
+      "status": "FUT",
+      "start_time": "2026-12-31T20:00:00Z"
+    },
+    {
+      "id": "2026020644",
+      "date": "2026-12-31",
+      "label": "Canadiens @ Lightning",
+      "status": "FUT",
+      "start_time": "2026-12-31T19:00:00Z"
+    },
+    {
+      "id": "2026020645",
+      "date": "2026-12-31",
+      "label": "Capitals @ Blue Jackets",
+      "status": "FUT",
+      "start_time": "2026-12-31T19:00:00Z"
+    },
+    {
+      "id": "2026020643",
+      "date": "2026-12-31",
+      "label": "Hurricanes @ Red Wings",
+      "status": "FUT",
+      "start_time": "2026-12-31T19:00:00Z"
+    },
+    {
+      "id": "2026020648",
+      "date": "2026-12-31",
+      "label": "Jets @ Flames",
+      "status": "FUT",
+      "start_time": "2027-01-01T01:00:00Z"
+    },
+    {
+      "id": "2026020642",
+      "date": "2026-12-31",
+      "label": "Penguins @ Senators",
+      "status": "FUT",
+      "start_time": "2026-12-31T19:00:00Z"
+    },
+    {
+      "id": "2026020649",
+      "date": "2026-12-31",
+      "label": "Rangers @ Stars",
+      "status": "FUT",
+      "start_time": "2027-01-01T02:00:00Z"
     }
   ]
 }

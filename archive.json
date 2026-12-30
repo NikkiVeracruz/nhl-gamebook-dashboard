@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:39:38.370231+00:00",
+  "updated_at": "2026-12-30T10:35:36.038337+00:00",
   "games": [
     {
       "id": "2026020627",
@@ -87,7 +87,7 @@
       "id": "2026020636",
       "date": "2026-12-29",
       "label": "Maple Leafs @ Ducks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-30T03:00:00Z",
       "away_score": 5,
       "home_score": 2,
@@ -156,7 +156,7 @@
       "id": "2026020635",
       "date": "2026-12-29",
       "label": "Flyers @ Kraken",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-30T02:40:00Z",
       "away_score": 1,
       "home_score": 3,
