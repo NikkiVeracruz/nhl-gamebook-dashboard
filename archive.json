@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:45:50.188806+00:00",
+  "updated_at": "2026-12-31T05:39:15.216974+00:00",
   "games": [
     {
       "id": "2026020638",
@@ -18,7 +18,7 @@
       "id": "2026020639",
       "date": "2026-12-30",
       "label": "Oilers @ Bruins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-31T00:30:00Z",
       "away_score": 4,
       "home_score": 1,
@@ -36,6 +36,52 @@
       },
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020639.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020639.HTM"
+    },
+    {
+      "id": "2026020641",
+      "date": "2026-12-30",
+      "label": "Maple Leafs @ Kings",
+      "status": "FINAL",
+      "start_time": "2026-12-31T03:00:00Z",
+      "away_score": 2,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          2,
+          0,
+          0
+        ],
+        "home": [
+          0,
+          1,
+          2
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020641.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020641.HTM"
+    },
+    {
+      "id": "2026020640",
+      "date": "2026-12-30",
+      "label": "Kraken @ Canucks",
+      "status": "FINAL",
+      "start_time": "2026-12-31T02:30:00Z",
+      "away_score": 1,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          0
+        ],
+        "home": [
+          2,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020640.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020640.HTM"
     },
     {
       "id": "2026020637",
