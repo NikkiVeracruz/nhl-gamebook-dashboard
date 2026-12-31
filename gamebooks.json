@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2026-12-31T11:30:17.852450+00:00",
+  "updated_at": "2026-12-31T19:00:05.534396+00:00",
   "games": [
     {
       "id": "2026020637",
@@ -132,21 +132,21 @@
       "id": "2026020644",
       "date": "2026-12-31",
       "label": "Canadiens @ Lightning",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-31T19:00:00Z"
     },
     {
       "id": "2026020645",
       "date": "2026-12-31",
       "label": "Capitals @ Blue Jackets",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-31T19:00:00Z"
     },
     {
       "id": "2026020643",
       "date": "2026-12-31",
       "label": "Hurricanes @ Red Wings",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-31T19:00:00Z"
     },
     {
@@ -160,7 +160,7 @@
       "id": "2026020642",
       "date": "2026-12-31",
       "label": "Penguins @ Senators",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-31T19:00:00Z"
     },
     {
