@@ -5,7 +5,7 @@
     "2026-12-30",
     "2026-12-31"
   ],
-  "updated_at": "2026-12-31T00:39:17.005551+00:00",
+  "updated_at": "2026-12-31T02:59:51.409792+00:00",
   "games": [
     {
       "id": "2026020626",
@@ -277,28 +277,32 @@
       "id": "2026020640",
       "date": "2026-12-30",
       "label": "Kraken @ Canucks",
-      "status": "FUT",
-      "start_time": "2026-12-31T02:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-31T02:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020640.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020640.HTM"
     },
     {
       "id": "2026020641",
       "date": "2026-12-30",
       "label": "Maple Leafs @ Kings",
-      "status": "FUT",
+      "status": "PRE",
       "start_time": "2026-12-31T03:00:00Z"
     },
     {
       "id": "2026020639",
       "date": "2026-12-30",
       "label": "Oilers @ Bruins",
-      "status": "PRE",
-      "start_time": "2026-12-31T00:30:00Z"
+      "status": "LIVE",
+      "start_time": "2026-12-31T00:30:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020639.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020639.HTM"
     },
     {
       "id": "2026020638",
       "date": "2026-12-30",
       "label": "Sabres @ Panthers",
-      "status": "LIVE",
+      "status": "CRIT",
       "start_time": "2026-12-31T00:00:00Z",
       "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020638.HTM",
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020638.HTM"
