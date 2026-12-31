@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-31T11:30:17.904579+00:00",
+  "updated_at": "2026-12-31T21:47:09.074305+00:00",
   "games": [
+    {
+      "id": "2026020642",
+      "date": "2026-12-31",
+      "label": "Penguins @ Senators",
+      "status": "FINAL",
+      "start_time": "2026-12-31T19:00:00Z",
+      "away_score": 3,
+      "home_score": 6,
+      "period_scores": {
+        "away": [
+          0,
+          0,
+          3
+        ],
+        "home": [
+          3,
+          2,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020642.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020642.HTM"
+    },
+    {
+      "id": "2026020643",
+      "date": "2026-12-31",
+      "label": "Hurricanes @ Red Wings",
+      "status": "FINAL",
+      "start_time": "2026-12-31T19:00:00Z",
+      "away_score": 5,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          3,
+          0,
+          2
+        ],
+        "home": [
+          1,
+          1,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020643.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020643.HTM"
+    },
+    {
+      "id": "2026020645",
+      "date": "2026-12-31",
+      "label": "Capitals @ Blue Jackets",
+      "status": "FINAL",
+      "start_time": "2026-12-31T19:00:00Z",
+      "away_score": 8,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          2,
+          4,
+          2
+        ],
+        "home": [
+          2,
+          1,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020645.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020645.HTM"
+    },
+    {
+      "id": "2026020644",
+      "date": "2026-12-31",
+      "label": "Canadiens @ Lightning",
+      "status": "FINAL",
+      "start_time": "2026-12-31T19:00:00Z",
+      "away_score": 4,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          1,
+          2,
+          1
+        ],
+        "home": [
+          1,
+          0,
+          0
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020644.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020644.HTM"
+    },
     {
       "id": "2026020638",
       "date": "2026-12-30",
