@@ -5,7 +5,7 @@
     "2027-01-01",
     "2027-01-02"
   ],
-  "updated_at": "2027-01-01T08:53:04.370523+00:00",
+  "updated_at": "2027-01-01T21:47:01.024338+00:00",
   "games": [
     {
       "id": "2026020647",
@@ -197,29 +197,37 @@
       "id": "2026020651",
       "date": "2027-01-01",
       "label": "Bruins @ Blackhawks",
-      "status": "FUT",
-      "start_time": "2027-01-01T20:00:00Z"
+      "status": "LIVE",
+      "start_time": "2027-01-01T20:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020651.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020651.HTM"
     },
     {
       "id": "2026020652",
       "date": "2027-01-01",
       "label": "Devils @ Ducks",
-      "status": "FUT",
-      "start_time": "2027-01-01T21:00:00Z"
+      "status": "LIVE",
+      "start_time": "2027-01-01T21:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020652.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020652.HTM"
     },
     {
       "id": "2026020653",
       "date": "2027-01-01",
       "label": "Flyers @ Sharks",
-      "status": "FUT",
-      "start_time": "2027-01-01T21:00:00Z"
+      "status": "LIVE",
+      "start_time": "2027-01-01T21:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020653.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020653.HTM"
     },
     {
       "id": "2026020650",
       "date": "2027-01-01",
       "label": "Panthers @ Predators",
-      "status": "FUT",
-      "start_time": "2027-01-01T19:00:00Z"
+      "status": "CRIT",
+      "start_time": "2027-01-01T19:00:00Z",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020650.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020650.HTM"
     },
     {
       "id": "2026020654",
