@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2026-12-31T23:04:02.059888+00:00",
+  "updated_at": "2027-01-01T00:12:03.626726+00:00",
   "games": [
     {
       "id": "2026020637",
@@ -116,16 +116,18 @@
       "id": "2026020647",
       "date": "2026-12-31",
       "label": "Avalanche @ Mammoth",
-      "status": "PRE",
+      "status": "LIVE",
       "start_time": "2026-12-31T23:00:00Z",
       "neutral_site": true,
-      "venue_name": "Rice-Eccles Stadium"
+      "venue_name": "Rice-Eccles Stadium",
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020647.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020647.HTM"
     },
     {
       "id": "2026020646",
       "date": "2026-12-31",
       "label": "Blues @ Golden Knights",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2026-12-31T20:00:00Z",
       "away_score": 4,
       "home_score": 2,
