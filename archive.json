@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:55:52.549642+00:00",
+  "updated_at": "2027-01-02T01:39:26.113331+00:00",
   "games": [
     {
       "id": "2026020650",
@@ -15,10 +15,56 @@
       "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020650.HTM"
     },
     {
+      "id": "2026020653",
+      "date": "2027-01-01",
+      "label": "Flyers @ Sharks",
+      "status": "OFF",
+      "start_time": "2027-01-01T21:00:00Z",
+      "away_score": 2,
+      "home_score": 1,
+      "period_scores": {
+        "away": [
+          1,
+          1,
+          0
+        ],
+        "home": [
+          0,
+          0,
+          1
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020653.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020653.HTM"
+    },
+    {
+      "id": "2026020652",
+      "date": "2027-01-01",
+      "label": "Devils @ Ducks",
+      "status": "OFF",
+      "start_time": "2027-01-01T21:00:00Z",
+      "away_score": 1,
+      "home_score": 3,
+      "period_scores": {
+        "away": [
+          0,
+          1,
+          0
+        ],
+        "home": [
+          0,
+          0,
+          3
+        ]
+      },
+      "gs_url": "https://www.nhl.com/scores/htmlreports/20262027/GS020652.HTM",
+      "es_url": "https://www.nhl.com/scores/htmlreports/20262027/ES020652.HTM"
+    },
+    {
       "id": "2026020651",
       "date": "2027-01-01",
       "label": "Bruins @ Blackhawks",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2027-01-01T20:00:00Z",
       "away_score": 2,
       "home_score": 3,
