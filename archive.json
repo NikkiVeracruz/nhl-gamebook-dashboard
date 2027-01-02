@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T01:51:41.378906+00:00",
+  "updated_at": "2027-01-02T06:59:25.588167+00:00",
   "games": [
     {
       "id": "2026020654",
       "date": "2027-01-01",
       "label": "Wild @ Penguins",
-      "status": "FINAL",
+      "status": "OFF",
       "start_time": "2027-01-01T23:00:00Z",
       "away_score": 5,
       "home_score": 2,
